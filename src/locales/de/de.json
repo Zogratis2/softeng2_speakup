@@ -1,0 +1,416 @@
+{
+    "speakup": "SpeakUp",
+    "sidebar": {
+        "home": "Startseite",
+        "reports": "Berichte",
+        "speakup": "Neu",
+        "notifications": "Benachrichtigungen",
+        "settings": "Einstellungen",
+        "collapse": "Einklappen",
+        "expand": "Ausklappen"
+    },
+    "common": {
+        "cancel": "Abbrechen",
+        "save": "Speichern",
+        "saving": "Speichern...",
+        "you": "Du"
+    },
+    "crash": {
+        "msg": "Hoppla! Die App ist abgestürzt."
+    },
+    "home": {
+        "header": "Startseite | SpeakUp",
+        "title": "Startseite",
+        "mls": "Meine letzten Berichte",
+        "rs": "Aktuelle Berichte",
+        "search": "SpeakUp durchsuchen",
+        "vams": "Alle meine Berichte anzeigen",
+        "vas": "Alle Berichte anzeigen",
+        "empty_submissions": {
+            "title": "Noch keine Berichte!",
+            "subtitle": "Erstelle deinen ersten Bericht, um ihn hier zu sehen",
+            "post": "Erstelle deinen ersten Bericht",
+            "load": "Demo-Berichte laden"
+        },
+        "install": {
+            "title": "SpeakUp installieren",
+            "ios": {
+                "title": "Unter iOS",
+                "step1": "Öffne SpeakUp in Safari.",
+                "step2": "Wenn du iOS 26 oder höher nutzt, tippe unten auf die drei Punkte.",
+                "step3": "Tippe auf „Teilen“.",
+                "step4": "Im Teilen‑Sheet tippe auf „Zum Home‑Bildschirm hinzufügen“.",
+                "step5": "Setze den Namen auf „SpeakUp“ oder wie du möchtest.",
+                "step6": "Tippe auf „Hinzufügen“.",
+                "step7": "Du kannst jetzt über den Home‑Bildschirm auf SpeakUp zugreifen!"
+            },
+            "macos": {
+                "title": "Unter macOS",
+                "step1": "Öffne SpeakUp in Safari.",
+                "step2": "Klicke auf „Teilen“.",
+                "step3": "Klicke auf „Zum Dock hinzufügen“.",
+                "step4": "Setze den Namen auf „SpeakUp“ oder wie du möchtest.",
+                "step5": "Klicke auf „Hinzufügen“.",
+                "step6": "Du kannst jetzt über das Dock auf SpeakUp zugreifen!"
+            },
+            "android": {
+                "title": "Unter Android",
+                "step1": "Öffne SpeakUp in Chrome.",
+                "step2": "Tippe auf „Mehr“.",
+                "step3": "Tippe auf „Zum Home‑Bildschirm hinzufügen“.",
+                "step4": "Tippe auf „Installieren“.",
+                "step5": "Befolge die Anweisungen auf dem Bildschirm.",
+                "step6": "Du kannst jetzt über den Home‑Bildschirm auf SpeakUp zugreifen!"
+            },
+            "win": {
+                "title": "Unter Windows (mit Chrome)",
+                "step1": "Öffne SpeakUp in Chrome.",
+                "step2": "Klicke auf „Mehr“.",
+                "step3": "Klicke auf „Übertragen, speichern und teilen“.",
+                "step4": "Klicke auf „Seite als App installieren“.",
+                "step5": "Befolge die Anweisungen auf dem Bildschirm."
+            },
+            "others": {
+                "title": "Auf einem anderen System?",
+                "subtitle": "Wir können dir dabei nicht helfen, aber es gibt unzählige Online-Ressourcen, die dich leiten können."
+            }
+        }
+    },
+    "reports": {
+        "header": "Berichte | SpeakUp",
+        "user_search": "Meine Berichte durchsuchen",
+        "admin_search": "Alle Berichte durchsuchen",
+        "user_title": "Meine Berichte",
+        "admin_title": "Alle Berichte",
+        "clear": "Leeren",
+        "selected": "ausgewählt",
+        "reports": "Berichte",
+        "filtered": "(gefiltert)"
+    },
+    "report": {
+        "welcome_msg": "Willkommen zum Anfang dieses Berichts.",
+        "start_of_convo": "Dies ist der Beginn deiner Konversation.",
+        "loading": "Laden... | SpeakUp",
+        "loaded": "| SpeakUp",
+        "copied": "Nachricht in die Zwischenablage kopiert!",
+        "goback": "Zurück",
+        "delete_msg_modal": {
+            "title": "Nachricht löschen?",
+            "ays": "Bist du sicher, dass du diese Nachricht löschen möchtest? Dieser Vorgang kann nicht rückgängig gemacht werden.",
+            "delete": "Löschen",
+            "deleting": "Lösche...",
+            "cancel": "Abbrechen"
+        },
+        "not_found": {
+            "title": "Bericht nicht gefunden!",
+            "subtitle": "Der gesuchte Bericht existiert nicht.",
+            "return": "Zur Startseite"
+        },
+        "download_file": "Datei herunterladen",
+        "msg_deleted": "Nachricht gelöscht",
+        "msg_delete_error": "Nachricht konnte nicht gelöscht werden",
+        "settings": "Berichtseinstellungen",
+        "replying_to": "Antwort an",
+        "ctx_menu": {
+            "reply": "Antworten",
+            "copy": "In die Zwischenablage kopieren",
+            "delete": "Löschen"
+        },
+        "users": {
+            "you": "Du",
+            "sus": "SpeakUp-System"
+        },
+        "settings_modal": {
+            "title": "Berichtseinstellungen",
+            "status": {
+                "title": "Berichtsstatus"
+            },
+            "privacy": {
+                "title": "Datenschutz"
+            },
+            "share": {
+                "title": "Teilen",
+                "subtitle": "Steuere, wer deine Berichte sehen kann. Beachte, dass Super‑Admins alle deine Berichte sehen können.",
+                "remove": "Diesen Benutzer entfernen",
+                "op": "Berichtsersteller",
+                "add_input": "Füge einen Benutzer hinzu, indem du seine E‑Mail eingibst.",
+                "rus": {
+                    "prompt": "Bist du sicher, dass du diesen Benutzer entfernen möchtest? Dieser Vorgang kann nicht rückgängig gemacht werden.",
+                    "remove": "Entfernen"
+                }
+            },
+            "danger": {
+                "title": "Gefahrenbereich",
+                "desc": "Diesen Bericht und alle seine Nachrichten dauerhaft entfernen.",
+                "bttn": "Bericht löschen"
+            }
+        },
+        "reply_bar": {
+            "placeholder": "Schreibe eine Nachricht...",
+            "send": "Senden"
+        },
+        "toast": {
+            "file_limit": "Einige Dateien überschreiten 10 MB.",
+            "wait": "Bitte warten...",
+            "send_fail": "Nachricht konnte nicht gesendet werden.",
+            "file_upload_error": "Einige Dateien konnten nicht hochgeladen werden.",
+            "report_deleted": "Bericht gelöscht.",
+            "report_delete_fail": "Bericht konnte nicht gelöscht werden.",
+            "status_update_fail": "Status konnte nicht geändert werden.",
+            "status": "Status",
+            "settings_saved": "Einstellungen gespeichert.",
+            "settings_fail": "Einstellungen konnten nicht gespeichert werden.",
+            "unf": "Benutzer nicht gefunden!",
+            "aha": "Benutzer hat bereits Zugriff!",
+            "ua": "Benutzer hinzugefügt!",
+            "ar": "Zugriff entfernt!",
+            "downloaded": "Heruntergeladen",
+            "df": "Download fehlgeschlagen!"
+        }
+    },
+    "post": {
+        "header": "Neu | SpeakUp",
+        "title": "Neu",
+        "departments": {
+            "select": "Auswählen",
+            "facilities": "Einrichtungen",
+            "faculty": "Fakultät",
+            "itdept": "IT‑Abteilung",
+            "curriculum": "Lehrplan",
+            "grading": "Benotung",
+            "sdfo": "Amt für studentische Disziplin und Ausbildung",
+            "cgcc": "Beratungs‑ und Guidance‑Zentrum",
+            "enrollment": "Einschreibung",
+            "speakup": "SpeakUp",
+            "others": "Andere",
+            "announcement": "Ankündigung",
+            "all": "Alle Abteilungen"
+        },
+        "attached_files": "Angehängte Dateien",
+        "subject": "Betreff",
+        "message": "Nachricht",
+        "attach": "Dateien anhängen",
+        "sharesettings": "Datenschutz",
+        "draft_loaded": "Entwurf geladen!",
+        "delete": {
+            "delete": "Löschen?",
+            "yes": "Ja",
+            "no": "Nein"
+        },
+        "share": {
+            "description": "Wähle, wie deine Einreichung verwaltet wird:",
+            "admin_share_to_admin": "Admins können mit anderen Admins teilen",
+            "admin_share_to_user": "Admins können mit regulären Benutzern teilen",
+            "admin_can_pass": "Admins können an andere Admins weitergeben",
+            "user_can_share": "Ich kann dies mit anderen teilen"
+        },
+        "post_guidelines": {
+            "title": "Einreichungsrichtlinien",
+            "subtitle": "'Mit großer Macht kommt große Verantwortung.' Hier erfährst du, wie du deine Stimme verantwortungsbewusst auf SpeakUp einsetzen und einen sicheren Raum für alle schaffen kannst! Nutze diesen Leitfaden, um deine Einreichung zu optimieren und es allen zu erleichtern, dir zu helfen.",
+            "r1": {
+                "title": "Sei klar und präzise",
+                "p1": "Gib spezifische Details wie Datum, Uhrzeit und Ort an",
+                "p2": "Beschreibe, was passiert ist, nicht nur, wie du dich fühlst",
+                "p3": "Wenn du ein Problem mit einer Einrichtung meldest, gib Gebäude, Etage und Raumnummer an",
+                "p4": "Bei akademischen Anliegen, gib bei Bedarf Kurscodes oder Dozentennamen an"
+            },
+            "r2": {
+                "title": "Bleibe respektvoll",
+                "p1": "Verwende stets professionelle, respektvolle Sprache",
+                "p2": "Konzentriere dich auf das Problem, nicht auf Angriffe gegen Personen",
+                "p3": "Denke daran, dass Schulpersonal, Administratoren und möglicherweise andere Schüler deinen Bericht lesen",
+                "p4": "Vermeide provokative Sprache, Beleidigungen oder persönliche Angriffe"
+            },
+            "r3": {
+                "title": "Ein Problem pro Bericht",
+                "p1": "Reiche separate Berichte für unterschiedliche Probleme ein",
+                "p2": "Ein einzelnes Problem ist leichter nachzuverfolgen und der richtigen Abteilung zuzuordnen",
+                "p3": "Mehrere Probleme in einem Bericht können übersehen oder nur teilweise bearbeitet werden",
+                "p4": "Beispiel: WLAN‑Probleme in der Bibliothek sollten separat von einem Benotungsproblem gemeldet werden"
+            },
+            "r4": {
+                "title": "Beweise bereitstellen",
+                "p1": "Lade relevante Fotos, Screenshots oder Dokumente hoch",
+                "p2": "Ein Bild einer defekten Einrichtung ist hilfreicher als nur eine Beschreibung",
+                "p3": "Screenshots von Fehlermeldungen helfen der IT, schneller zu diagnostizieren",
+                "p4": "Dokumente mit Zeitstempeln erhöhen die Glaubwürdigkeit",
+                "p5": "Denke daran, persönliche Informationen anderer zu verwischen, falls sichtbar"
+            },
+            "r5": {
+                "title": "Sei ehrlich",
+                "p1": "Gib stets genaue und ehrliche Informationen an",
+                "p2": "Falsche Berichte verschwenden Zeit und Ressourcen",
+                "p3": "Sie können Hilfe für Studenten, die wirklich Unterstützung benötigen, verzögern",
+                "p4": "Irreführende Informationen können zu falschen Lösungen führen"
+            },
+            "r6": {
+                "title": "Privatsphäre respektieren",
+                "p1": "Teile keine persönlichen Informationen über andere ohne deren Zustimmung",
+                "p2": "Vermeide das Veröffentlichen von vollständigen Namen, Telefonnummern oder Adressen anderer Studenten oder Mitarbeitender",
+                "p3": "Wenn du Screenshots teilst, verwische Namen und Gesichter von nicht beteiligten Personen",
+                "p4": "Schütze die Privatsphäre aller im Bericht genannten Personen"
+            },
+            "r7": {
+                "title": "Sei geduldig",
+                "p1": "Gib Zeit für Untersuchung und Antwort",
+                "p2": "Verschiedene Probleme benötigen unterschiedlich lange Zeit zur Lösung",
+                "p3": "Komplexe Probleme können mehrere Abteilungen und längere Untersuchungen erfordern",
+                "p4": "Du kannst jederzeit den Status deines Berichts prüfen und Updates hinzufügen"
+            },
+            "r8": {
+                "title": "Bleibe engagiert",
+                "p1": "Antworte zügig auf Nachfragen von Administratoren",
+                "p2": "Sieh nach Updates zu deinem Bericht nach",
+                "p3": "Wenn du eine Lösung erhältst, bestätige, ob sie funktioniert hat",
+                "p4": "Nicht reagierende Meldende können ggf. deren Fälle geschlossen bekommen"
+            },
+            "r9": {
+                "title": "TEILEN SIE NIEMALS sensible persönliche Informationen",
+                "p1": {
+                    "pr": "❌ Nicht einschließen:",
+                    "p1": "Passwörter – für E‑Mail, Schulkonten, soziale Medien oder jedes System",
+                    "p2": "Kredit‑/Debitkartennummern – oder jegliche Finanzkontoinformationen",
+                    "p3": "Sozialversicherungsnummern – oder staatliche Ausweisnummern",
+                    "p4": "Bankkontodaten – Bankleitzahl, Kontonummer",
+                    "p5": "Heimatadressen – es sei denn, sie sind für den Bericht zwingend nötig",
+                    "p6": "Persönliche Identifikationsnummern (PINs) – für alles"
+                },
+                "p2": {
+                    "pr": "✅ Stattdessen:",
+                    "p1": "Schulpersonal wird NIEMALS nach deinem Passwort fragen. Wenn doch, melde es sofort",
+                    "p2": "Ist Zahlungsinformation relevant (z. B. bei einer Rechnungsbeschwerde), sage einfach „Ich wurde falsch berechnet“, ohne Kartennummern zu teilen",
+                    "p3": "Zur Identitätsprüfung nutzen Administratoren andere offizielle Schulkanäle, nicht sensible Infos im Bericht",
+                    "p4": "Wenn du dir nicht sicher bist, ob Informationen sicher zu teilen sind, lass sie weg – das Personal kann bei Bedarf über sichere Kanäle nachfragen"
+                }
+            },
+            "r10": {
+                "title": "Verbotene Inhalte",
+                "p1": "Hassrede – diskriminierende Sprache, die sich gegen Rasse, Religion, Geschlecht, sexuelle Orientierung, Behinderung oder andere geschützte Merkmale richtet",
+                "p2": "Belästigung oder Mobbing – wiederholtes, feindseliges oder einschüchterndes Verhalten gegenüber Personen oder Gruppen",
+                "p3": "Bedrohungen oder Gewalt – jede Sprache, die Schaden an Personen oder Eigentum andeutet",
+                "p4": "Illegale Aktivitäten – Inhalte, die illegale Handlungen fördern oder beschreiben",
+                "p5": "Explizite oder erwachsene Inhalte – sexuell explizites Material oder grafische Gewalt",
+                "p6": "Urheberrechtsverletzungen – das Teilen von urheberrechtlich geschütztem Material ohne Erlaubnis",
+                "p7": "Spam – wiederholte Beiträge, Werbung oder Promotionsinhalte",
+                "p8": "Falsche Informationen – wissentlich irreführende oder erfundene Berichte"
+            },
+            "r11": {
+                "title": "Folgen von Verstößen",
+                "subtitle": "Berichte, die diese Richtlinien verletzen, können:",
+                "p1": "Zur administrativen Überprüfung markiert werden",
+                "p2": "Bearbeitet oder komplett entfernt werden",
+                "p3": "Zu temporären oder permanenten Kontoeinschränkungen führen",
+                "p4": "An die Schulverwaltung oder zuständige Behörden weitergeleitet werden",
+                "p5": "Deine Möglichkeit, zukünftige Berichte einzureichen, beeinträchtigen"
+            },
+            "r12": {
+                "title": "Was macht einen guten Bericht aus?",
+                "p1s": "Gutes Beispiel:",
+                "p1": "Das WLAN im dritten Stock des Bibliotheksstudienbereichs (in der Nähe der Fenster) trennt sich seit Montag alle 10–15 Minuten. Ich habe versucht, sowohl auf meinem Laptop als auch auf meinem Handy neu zu verbinden, und das Problem besteht sogar außerhalb der Stoßzeiten. Das macht es unmöglich, meine Zoom‑Kurse zu besuchen.",
+                "p2s": "Schlechtes Beispiel:",
+                "p2": "WLAN ist schlecht. Bitte reparieren."
+            },
+            "r13": {
+                "title": "Warum diese Richtlinien wichtig sind",
+                "p1s": "Für dich",
+                "p1": ": Klare, respektvolle Berichte erhalten schnellere, genauere Antworten",
+                "p2s": "Für das Personal",
+                "p2": ": Vollständige Informationen helfen ihnen, Probleme effizient zu lösen",
+                "p3s": "Für die Gemeinschaft",
+                "p3": ": Jeder verdient eine sichere, respektvolle Plattform, um Anliegen zu äußern",
+                "p4s": "Für die Schule",
+                "p4": ": Hilft, Ressourcen dort zu priorisieren, wo sie am meisten benötigt werden"
+            },
+            "gotit": "Verstanden!"
+        },
+        "save": "In Entwürfe speichern",
+        "post": "Posten",
+        "warning": "Hochgeladene Dateien dürfen insgesamt höchstens 10 MB groß sein. Erlaubte Dateitypen sind nur PNG, JPG, PDF oder TXT. Stelle sicher, dass deine Einreichung den Richtlinien deiner Organisation entspricht.",
+        "warning_link": "Einreichungsrichtlinien ansehen",
+        "announcement_warning": "Beachte, dass jeder auf SpeakUp die von dir geposteten Ankündigungen sehen kann.",
+        "drafts_header": "Entwürfe",
+        "drafts_warning": "Entwürfe werden lokal gespeichert. Das Löschen deiner Cookies entfernt alle deine Entwürfe.",
+        "profanity_title": "Vielleicht möchtest du deine Einreichung bearbeiten.",
+        "profanity_body": "Unsere Mission mit SpeakUp ist es, jedem die Möglichkeit zu geben, seine Stimme zu erheben – aber mit großer Macht kommt große Verantwortung, deshalb ermutigen wir dich, verantwortungsbewusst zu sprechen.",
+        "profanity_post": "Trotzdem posten",
+        "edit": "Einreichung bearbeiten",
+        "select_department_error": "Wähle zuerst eine Abteilung aus!",
+        "subject_error": "Gib zuerst einen Betreff ein!!",
+        "message_error": "Gib zuerst eine Nachricht ein!",
+        "checking": "Bitte warten...",
+        "posting": "Spreche gerade...",
+        "submit_error": "Beim Senden deines Berichts ist ein Fehler aufgetreten. Versuche es später erneut.",
+        "profanity_check_error": "Beim Scannen auf Sprache ist ein Fehler aufgetreten."
+    },
+    "notifications": {
+        "header": "Benachrichtigungen | SpeakUp",
+        "title": "Benachrichtigungen",
+        "empty": {
+            "title": "Noch keine Benachrichtigungen",
+            "subtitle": "Du wirst benachrichtigt, wenn ein Admin antwortet oder sich der Status deines Berichts ändert."
+        }
+    },
+    "settings": {
+        "header": "Einstellungen | SpeakUp",
+        "title": "Einstellungen",
+        "section": {
+            "account": "Konto",
+            "preferences": "Einstellungen",
+            "session": "Sitzung"
+        },
+        "email": {
+            "title": "E‑Mail",
+            "subtitle": "Dieses Konto ist mit deinem Google‑Konto verknüpft. Du kannst deine E‑Mail nicht ändern."
+        },
+        "password": {
+            "title": "Passwort",
+            "subtitle": "Dieses Konto ist mit deinem Google‑Konto verknüpft. Du kannst dein Passwort über die Google‑Kontoeinstellungen ändern."
+        },
+        "theme": {
+            "title": "Thema",
+            "subtitle": {
+                "light": "Hell",
+                "dark": "Dunkel"
+            }
+        },
+        "language": {
+            "title": "Sprache",
+            "note": "* Andere Sprachen als Englisch werden maschinell übersetzt und sind noch nicht zu 100 % fertig."
+        },
+        "notifications": {
+            "title": "Benachrichtigungen",
+            "by_app": "Benachrichtige mich auf SpeakUp",
+            "by_mail": "Benachrichtige mich per E‑Mail"
+        },
+        "signout": {
+            "title": "Abmelden",
+            "modal": {
+                "title": "Abmelden",
+                "subtitle": "Bist du sicher, dass du dich abmelden möchtest? Du kannst dich jederzeit wieder anmelden.",
+                "logout": "Abmelden",
+                "cancel": "Abbrechen"
+            }
+        },
+        "delete_account": {
+            "title": "Konto löschen",
+            "subtitle": "Wenn du dein Konto löschst, werden alle Daten auf SpeakUp gelöscht. Dieser Vorgang kann nicht rückgängig gemacht werden."
+        }
+    },
+    "splash": {
+        "dyk": "Wusstest du schon?",
+        "source": "Interessante Fakten stammen von Science Focus.",
+        "load_info": "Lädt es zu lange? Versuche, deine Adblocker zu deaktivieren."
+    },
+    "submission": {
+        "status": {
+            "status": "Status",
+            "submitted": "Eingereicht",
+            "in_progress": "In Bearbeitung",
+            "resolved": "Gelöst",
+            "rejected": "Abgelehnt",
+            "Escalated": "Eskalierte",
+            "under_review": "In Überprüfung",
+            "all": "Alle Status"
+        }
+    }
+}

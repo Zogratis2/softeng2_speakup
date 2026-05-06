@@ -1,0 +1,376 @@
+{
+    "speakup": "Peakupsay",
+    "sidebar": {
+        "home": "Omehay",
+        "reports": "Eportsray",
+        "speakup": "Ewnay",
+        "notifications": "Otificationsnay",
+        "settings": "Ettingssay",
+        "collapse": "Ollapsecay",
+        "expand": "Expandway"
+    },
+    "common": {
+        "cancel": "Ancelcay",
+        "save": "Avesay",
+        "saving": "Avingsay..."
+    },
+    "crash": {
+        "msg": "Oopsaway! Ethay appway ashedcray."
+    },
+    "home": {
+        "header": "Omehay | Peakupsay",
+        "title": "Omehay",
+        "mls": "Ymay Ecentray Eportsray",
+        "rs": "Ecentray Eportsray",
+        "search": "Earchsay Peakupsay",
+        "vams": "Iewvay Allway Ymay Eportsray",
+        "vas": "Iewvay Allway Eportsray",
+        "empty_submissions": {
+            "title": "Onay eportsray etyay!",
+            "subtitle": "Reatecay ouryay irstfay eportray otay eesay itway erehay",
+            "post": "Reatecay ouryay irstfay eportray",
+            "load": "Oadlay emoday eportsray"
+        },
+        "install": {
+            "title": "Installway Peakupsay",
+            "ios": {
+                "title": "Onway iOSway",
+                "step1": "Openway Peakupsay inway Afarisay.",
+                "step2": "Ifway you'reway onway iOSway 26 orway aterlay, aptay ethay ethreeway otsday atway ethay ottombay.",
+                "step3": "Aptay 'Areshay'.",
+                "step4": "Onway ethay areshay eetsay, aptay 'Addway otay Omehay Creensay'.",
+                "step5": "Etsay ethay amenay otay 'Peakupsay' orway ateverwhay youway ikelay.",
+                "step6": "Aptay 'Addway'.",
+                "step7": "Youway ancay ownay accessway Peakupsay omfray ethay Omehay Creensay!"
+            },
+            "macos": {
+                "title": "Onway acOSmay",
+                "step1": "Openway Peakupsay inway Afarisay.",
+                "step2": "Lickcay 'Areshay'.",
+                "step3": "Lickcay 'Addway otay Ockday'.",
+                "step4": "Etsay ethay amenay otay 'Peakupsay' orway ateverwhay youway ikelay.",
+                "step5": "Lickcay 'Addway'.",
+                "step6": "Youway ancay ownay accessway Peakupsay omfray ethay Ockday!"
+            },
+            "android": {
+                "title": "Onway Androidway",
+                "step1": "Openway Peakupsay inway Romechay.",
+                "step2": "Aptay 'Oremay'.",
+                "step3": "Aptay 'Addway otay Omehay Creensay'.",
+                "step4": "Aptay 'Installway'.",
+                "step5": " Ollowfay ethay onway-creensay instructionsway.",
+                "step6": "Youway ancay ownay accessway Peakupsay omfray ethay Omehay Creensay!"
+            },
+            "win": {
+                "title": "Onway Indowsway (usingway Romechay)",
+                "step1": "Openway Peakupsay inway Romechay.",
+                "step2": "Lickcay 'Oremay'.",
+                "step3": "Lickcay 'Astcay, avesay, andway areshay'.",
+                "step4": "Lickcay 'Installway agepay asway appway'.",
+                "step5": "Ollowfay ethay onway-creensay instructionsway."
+            },
+            "others": {
+                "title": "Onway away ifferentday ystemsay?",
+                "subtitle": "Eway ancatway elphay youway ithway atthay, utbay erethay areway ountlesscay esourcesray onlineway atthay ancay uidegay youway."
+            }
+        }
+    },
+    "reports": {
+        "header": "Eportsray | Peakupsay",
+        "user_search": "Earchsay Ymay Eportsray",
+        "admin_search": "Earchsay Allway Eportsray",
+        "user_title": "Ymay Eportsray",
+        "admin_title": "Allway Eportsray",
+        "clear": "Learcay",
+        "selected": "electedsay",
+        "reports": "eportsray",
+        "filtered": "(ilteredfay)"
+    },
+    "report": {
+        "welcome_msg": "Elcomeway otay ethay eginningbay ofway isthay eportray.",
+        "start_of_convo": "Isthay isway ethay artstay ofway ouryay onversationcay.",
+        "loading": "Oadinglay... | Peakupsay",
+        "loaded": "| Peakupsay",
+        "copied": "Essagemay opiedcay otay ipboardclay!",
+        "goback": "Ogay ackbay",
+        "delete_msg_modal": {
+            "title": "Eleteday Essagemay?",
+            "ays": "Areway youway uresay youway antway otay eleteday isthay essagemay? Isthay actionway annotcay ebay undoneway.",
+            "delete": "Eleteday",
+            "deleting": "Eletingday...",
+            "cancel": "Ancelcay"
+        },
+        "not_found": {
+            "title": "Eportray otnay oundfay!",
+            "subtitle": "Ethay eportray you'reway ookinglay orfay oesday otnay existway.",
+            "return": "Ogay Omehay"
+        },
+        "download_file": "Ownloadday Ilefay",
+        "msg_deleted": "Essagemay eleteday",
+        "msg_delete_error": "Ailedfay otay eleteday essagemay",
+        "settings": "Eportray Ettingssay",
+        "replying_to": "Eplyingray otay",
+        "ctx_menu": {
+            "reply": "Eplyray",
+            "copy": "Opycay otay Ipboardclay",
+            "delete": "Eleteday"
+        },
+        "users": {
+            "you": "Ouyay",
+            "sus": "Peakupsay Ystemsay"
+        },
+        "settings_modal": {
+            "title": "Eportray Ettingssay",
+            "privacy": {
+                "title": "Rivacypay"
+            },
+            "share": {
+                "title": "Areshay",
+                "subtitle": "Ontrolcay owhay eessay ouryay eportsray. Aketay otenay atthay upersay adminsway ancay eesay allway ouryay eportsray.",
+                "remove": "Emoveray isthay userway",
+                "op": "Eportray reatorcay",
+                "add_input": "Addway away userway aybay enteringway eirthay emailway.",
+                "rus": {
+                    "prompt": "Areway youway uresay youway antway otay emoveray isthay userway? Isthay actionway annotcay ebay undoneway.",
+                    "remove": "Emoveray"
+                }
+            }
+        }
+    },
+    "post": {
+        "header": "Ewnay | Peakupsay",
+        "title": "Ewnay",
+        "departments": {
+            "select": "Electsay",
+            "facilities": "Acilitiesfay",
+            "faculty": "Acultyfay",
+            "itdept": "ITway Epartmentday",
+            "curriculum": "Urriculumcay",
+            "grading": "Radinggay",
+            "sdfo": "Tudentstay Isciplineday andway Ormationfay Officeway",
+            "cgcc": "Ollegecay Uidancegay andway Ounselingcay Entercay",
+            "enrollment": "Enrollmentway",
+            "speakup": "Peakupsay",
+            "others": "Othersway",
+            "announcement": "Announcementway",
+            "all": "Allway Epartmentsday"
+        },
+        "attached_files": "Attachedway Ilesfay",
+        "subject": "Ubjectsay",
+        "message": "Essagemay",
+        "attach": "Attachway Ilesfay",
+        "sharesettings": "Rivacypay",
+        "share": {
+            "description": "Hoosecay owhay ouryay ubmissionsay isway anagedmay:",
+            "admin_share_to_admin": "Adminsway ancay areshay otay otherway adminsway",
+            "admin_share_to_user": "Adminsway ancay areshay otay egularray usersway",
+            "admin_can_pass": "Adminsway ancay asspay otay otherway adminsway",
+            "user_can_share": "Iway ancay areshay isthay otay othersway"
+        },
+        "post_guidelines": {
+            "title": "Ubmissionsay Uidelinesgay",
+            "subtitle": "'Ithway eatgray owerpay omescay eatgray esponsibilityray.' Ere'shay owhay youway ancay useway ouryay oicevay esponsiblyray onway Peakupsay andway aintainmay away afesay pacesay orfay everyoneway! Useway isthay uidegay otay elphay optimizeway ouryay ubmissionsay otay akemay itway easierway orfay everyoneway otay elphay youway.",
+            "r1": {
+                "title": "Ebay Learcay andway Pecificsay",
+                "p1": "Includeway pecificsay etailsday ikelay atesday, imestay, andway ocationslay",
+                "p2": "Escribeday atwhay appenedhay, otnay ustjay owhay youway eelfay aboutway itway",
+                "p3": "Ifway eportingray away acilityfay issueway, entionmay ichwhay uildingbay, loorfay, oomray umbernay",
+                "p4": "Orfay academicway oncernscay, includeway oursecay odescay orway instructorway amesnay enwhay elevantray"
+            },
+            "r2": {
+                "title": "Taystay Espectfulray",
+                "p1": "Useway ofessionalpray, espectfulray anguagelay atway allway imestay",
+                "p2": "Ocusfay onway ethay issueway, otnay attackingway individualsway",
+                "p3": "Ememberray atthay choolsay affstay, administratorsway, andway ossiblypay otherway udentsstay illway eadray ouryay eportray",
+                "p4": "Avoidway inflammatoryway anguagelay, amenay-allingcay, orway ersonalpay attacksway"
+            },
+            "r3": {
+                "title": "Oneway Issueway Erpay Eportray",
+                "p1": "Ubmitsay eparatesay eportsray orfay unrelatedway issuesway",
+                "p2": "Away inglesay issueway isway easierway otay acktray andway assignway otay ethay ightray epartmentday",
+                "p3": "Ultiplemay issuesway inway oneway eportray aymay etgay overlookedway orway onlyway artiallypay addressedway",
+                "p4": "Exampleway: I-Fiway oblemspray inway ethay ibrarylay ouldshay ebay eparatesay omfray away adinggay oncerncay"
+            },
+            "r4": {
+                "title": "Rovidepay Evidenceway",
+                "p1": "Uploadway elevantray otosphay, creenshotssay, orway ocumentsday",
+                "p2": "Away icturepay ofway away rokenbay acilityfay isway oremay elpfulfay anthay ustjay escribingday itway",
+                "p3": "Creenshotssay ofway errorway essagesmay elphay ITway oubleshoottray asterfay",
+                "p4": "Ocumentsday ithway imestampsstay addway edibilitycray",
+                "p5": "Ememberray otay lurbay outway otherway eople'spay ersonalpay informationway ifway isiblevay"
+            },
+            "r5": {
+                "title": "Ebay Ruthfultay",
+                "p1": "Alwaysway ovidepray accurateway andway onesthay informationway",
+                "p2": "Alsefay eportsray asteway aluablevay imetay andway esourcesray",
+                "p3": "Eythay ancay elayday elphay orfay udentsstay owhay enuinelygay eednay assistanceway",
+                "p4": "Isleadingmay informationway ancay eadlay otay incorrectway olutionssay"
+            },
+            "r6": {
+                "title": "Espectpray Rivacypay",
+                "p1": "Oday otnay areshay ersonalpay informationway aboutway othersway ithoutway onsentcay",
+                "p2": "Avoidway ostingpay ullfay amesnay, honepay umbersnay, orway addressesway ofway otherway udentsstay orway affstay",
+                "p3": "Ifway aresharingway creenshotssay, lurbay outway amesnay andway acesfay ofway uninvolvedway individualsway",
+                "p4": "Rotectpay ethay ivacypay ofway everyoneway entionedmay inway ouryay eportray"
+            },
+            "r7": {
+                "title": "Ebay Atientpay",
+                "p1": "Allowway imetay orfay investigationway andway esponseray",
+                "p2": "Ifferentday issuesway aketay ifferentday amountsway ofway imetay otay esolveray",
+                "p3": "Omplexcay oblemspray aymay equireray ultiplemay epartmentsday andway ongerlay investigationway",
+                "p4": "Youway ancay alwaysway eckchay ethay atusstay ofway ouryay eportray andway addway updatesway"
+            },
+            "r8": {
+                "title": "Taystay Engagedway",
+                "p1": "Espondpray otay ollowfay-upway uestionsquay omfray administratorsway omptlypray",
+                "p2": "Eckchay ackbay orfay updatesway onway ouryay eportray",
+                "p3": "Ifway youway eceiveray away olutionsay, onfirmcay etherwhay itway orkedway",
+                "p4": "Unresponsiveway eportersray aymay avehay eirthay asescay osedclay"
+            },
+            "r9": {
+                "title": "EVERNAY Areshay Ensitivesay Ersonalpay Informationway",
+                "p1": {
+                    "pr": "❌ Oday OTNAY includeway:",
+                    "p1": "Asswordspay – orfay emailway, choolsay accountsway, ocialsay ediamay, orway anyway ystemsay",
+                    "p2": "Reditcay/ebitday ardcay umbersnay – orway anyway inancialfay accountway informationway",
+                    "p3": "Ocialsay Ecuritysay umbersnay – orway overnmentgay IDway umbersnay",
+                    "p4": "Ankbay accountway etailsday – outingray umbersnay, accountway umbersnay",
+                    "p5": "Omehay addressesway – unlessway absolutelyway ecessarynay orfay ethay eportray",
+                    "p6": "Ersonalpay identificationway umbersnay (INspay) – orfay anythingway"
+                },
+                "p2": {
+                    "pr": "✅ Atwhay otay oday insteadway:",
+                    "p1": "Choolsay affstay illway EVERNAY askway orfay ouryay asswordpay. Ifway omeoneway oesday, eportray itway immediatelyway",
+                    "p2": "Ifway aymentpay informationway isway elevantray (e.g., eportingray away illingbay issueway), ustjay aysay 'Iway asway argedchay incorrectlyway' ithoutway aresharingway ardcay umbersnay",
+                    "p3": "Orfay identityway erificationvay, administratorsway illway useway otherway officialway choolsay annelschay, otnay askway orfay ensitivesay infoway inway eportsray",
+                    "p4": "Ifway you'reway unwaresay etherwhay informationway isway afesay otay areshay, eavelay itway outway – affstay ancay askway orfay atwhay eythay eednay oughthray otherway ecuresay annelschay"
+                }
+            },
+            "r10": {
+                "title": "Rohibitedpay Ontentcay",
+                "p1": "Atehay Peechsay - iscriminatoryday anguagelay argetingtay aceray, eligionray, endergay, exualsay orientationway, isabilityday, orway anyway otherway otectedpray aracteristicchay",
+                "p2": "Arassmenthay orway ullyingbay - epeatedray, ostilehay, orway intimidatingway ehaviorbay owardtay individualsway orway oupsgray",
+                "p3": "Hreatstay orway iolencevay - anyway anguagelay uggestingsay armhay otay eoplepay orway opertypray",
+                "p4": "Illegalway activitiesway - ontentcay omotingpray orway escribingday illegalway actsway",
+                "p5": "Explicitway orway adultway ontentcay - exuallysay explicitway aterialmay orway aphicgray iolencevay",
+                "p6": "Opyrightcay iolationsvay - aresharingway opyrightedcay aterialmay ithoutway ermissionpay",
+                "p7": "Pamspay - epetitiveray ostspay, advertisementsway, orway omotionalpray ontentcay",
+                "p8": "Alsefay informationway - nowinglykay isleadingmay orway abricatedfay eportsray"
+            },
+            "r11": {
+                "title": "Onsequencescay ofway Violationsvay",
+                "subtitle": "Eportsray atthay iolatevay esethay uidelinesgay aymay:",
+                "p1": "Ebay aggedflay orfay administrativeway eviewray",
+                "p2": "Ebay editedway orway emovedray entirelyway",
+                "p3": "Esultray inway emporarytay orway ermanentpay accountway estrictionsray",
+                "p4": "Ebay escalatedway otay choolsay administrationway orway appropriateway authoritiesway",
+                "p5": "Affectway ouryay abilityway otay ubmitsay uturefay eportsray"
+            },
+            "r12": {
+                "title": "Atwhay Akesmay away Oodgay Eportray?",
+                "p1s": "Oodgay Exampleway:",
+                "p1": "Ethay I-Fiway inway ethay ibrary'slay irdthay-loorfay udystay areaway (earnay ethay indowsway) ashay eenbay isconnectingday everyway 10-15 inutesmay incesay Ondaymay. I'veway iedtray econnectingray onway othbay ymay aptoplay andway honepay, andway ethay issueway ersistspay evenway uringday onnay-eakpay ourshay. Isthay akesmay itway impossibleway otay attendway ymay Oomzay assesclay.",
+                "p2s": "Oorpay Exampleway:",
+                "p2": "I-Fiway uckssay. Ixfay itway easeplay."
+            },
+            "r13": {
+                "title": "Whyway Esethay Uidelinesgay Attermay",
+                "p1s": "Orfay youway",
+                "p1": ": Learcay, espectfulray eportsray etgay asterfay, oremay accurateway esponsesray",
+                "p2s": "Orfay affstay",
+                "p2": ": Ompletecay informationway elpshay emthay olvesay oblemspray efficientlyway",
+                "p3s": "Orfay ethay ommunitycay",
+                "p3": ": Everyoneway eservesday away afesay, espectfulray atformplay otay oicevay oncernscay",
+                "p4s": "Orfay ethay choolsay",
+                "p4": ": Elpshay ioritizepray esourcesray erewhay ey'reway eedednay ostmay"
+            },
+            "gotit": "Otgay itway!"
+        },
+        "save": "Avesay otay Raftsday",
+        "post": "Ostpay",
+        "warning": "Uploadedway ilesfay ancay onlyway ebay upway otay 10MB otaltay. Ilefay ypestay ustmay ebay PNGway, JPGway, PDFway, orway TXTway onlyway. Akemay uresay ouryay ubmissionsay adheresway otay ouryay organization’sway uidelinesgay.",
+        "warning_link": "Iewvay ubmissionsay uidelinesgay",
+        "announcement_warning": "Aketay otenay atthay everyoneway onway Peakupsay ancay eesay ethay announcementsway youway ostpay.",
+        "drafts_header": "Raftsday",
+        "drafts_warning": "Raftsday areway oredstay ocallylay. Learingcay ouryay ookiescay illway eleteday allway ouryay aftsday.",
+        "profanity_title": "Youway ightmay antway otay editway ouryay ubmissionsay.",
+        "profanity_body": "Ourway issionmay ithway Peakupsay isway otay ivegay everyoneway ethay owerpay otay amplifyway eirthay oicesvay—utbay ithway eatgray owerpay omescay eatgray esponsibilityray, osay eway encourageway youway otay peaksay upway esponsiblyray.",
+        "profanity_post": "Ostpay Anyway",
+        "edit": "Editway Ubmissionsay",
+        "select_department_error": "Electsay away epartmentday irstfay!",
+        "subject_error": "Enterway away ubjectsay irstfay!!",
+        "message_error": "Enterway away essagemay irstfay!",
+        "checking": "Oldhay onway...",
+        "posting": "Peakingsay Upway...",
+        "submit_error": "Omethingsay entway ongwray ubmittingsay ouryay eportray. Rytay againway aterlay.",
+        "profanity_check_error": "Omethingsay entway ongwray scanningsay orfay anguagelay."
+    },
+    "notifications": {
+        "header": "Otificationsnay | Peakupsay",
+        "title": "Otificationsnay",
+        "empty": {
+            "title": "Onay otificationsnay etyay",
+            "subtitle": "You'llway ebay otifiednay enwhay anway adminway epliesray orway ouryay eportray atusstay angeschay."
+        }
+    },
+    "settings": {
+        "header": "Ettingssay | Peakupsay",
+        "title": "Ettingssay",
+        "section": {
+            "account": "Accountway",
+            "preferences": "Referencespay",
+            "session": "Essionsay"
+        },
+        "email": {
+            "title": "Emailway",
+            "subtitle": "Isthay accountway isway inkedlay otay ouryay Ooglegay accountway. Youway annotcay angechay ouryay emailway."
+        },
+        "password": {
+            "title": "Asswordpay",
+            "subtitle": "Isthay accountway isway inkedlay otay ouryay Ooglegay accountway. Youway aymay angechay ouryay asswordpay oughthray Ooglegay Accountway ettingssay."
+        },
+        "theme": {
+            "title": "Hemeyat",
+            "subtitle": {
+                "light": "Ightlay",
+                "dark": "Arkday"
+            }
+        },
+        "language": {
+            "title": "Anguagelay"
+        },
+        "notifications": {
+            "title": "Otificationsnay"
+        },
+        "signout": {
+            "title": "Ogay outway",
+            "modal": {
+                "title": "Ogay outway",
+                "subtitle": "Areway youway uresay youway antway otay ogay outway? Youway ancay ogay inway againway atway anyway imetay.",
+                "logout": "Ogay outway",
+                "cancel": "Ancelcay"
+            }
+        },
+        "delete_account": {
+            "title": "Eleteday Accountway",
+            "subtitle": "Eletingday ouryay accountway illway eleteday allway ofway itsway ataday onway Peakupsay. Isthay actionway annotcay ebay undoneway."
+        }
+    },
+    "splash": {
+        "dyk": "Idday youway nowkay?",
+        "source": "Unfay actsfay areway ourcedsay omfray Ciencesay Ocusfay.",
+        "load_info": "Akingtay ootay onglay otay oadlay? Rytay isablingday ouryay adblockersway."
+    },
+    "submission": {
+        "status": {
+            "status": "Atusstay",
+            "submitted": "Ubmittedsay",
+            "in_progress": "Inway Rogresspray",
+            "resolved": "Esolvedray",
+            "rejected": "Ejectedray",
+            "Escalated": "Escalatedway",
+            "under_review": "Underway Eviewray",
+            "all": "Allway Atusstay"
+        }
+    }
+}

@@ -1,0 +1,240 @@
+.toast-container {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1000001;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 380px;
+    pointer-events: none;
+}
+
+.toast-item {
+    min-width: 280px;
+    max-width: 380px;
+    background-color: var(--bg-primary);
+    border-radius: 12px;
+    padding: 14px 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    pointer-events: auto;
+    position: relative;
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--text-secondary);
+}
+
+/* Toast icon */
+.toast-icon {
+    font-size: 24px;
+    flex-shrink: 0;
+}
+
+/* Toast content */
+.toast-content {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.toast-message {
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--text-primary);
+    font-weight: 500;
+    word-break: break-word;
+}
+
+/* Close button */
+.toast-close-btn {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: var(--text-secondary);
+    padding: 0;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    transition: all 0.2s;
+    flex-shrink: 0;
+}
+
+.toast-close-btn:hover {
+    background: var(--error);
+    color: var(--text-primary);
+}
+
+/* Animations */
+.toast-enter {
+    animation: slideIn 0.3s ease forwards;
+}
+
+.toast-exit {
+    animation: fadeOut 0.3s ease forwards;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideOut {
+    from {
+        transform: translateX(0);
+        opacity: 1;
+    }
+
+    to {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Progress bar animation */
+.toast-item::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: currentColor;
+    opacity: 0.3;
+    transform: scaleX(1);
+    transform-origin: left;
+    animation: progress linear forwards;
+}
+
+@keyframes progress {
+    from {
+        transform: scaleX(1);
+    }
+
+    to {
+        transform: scaleX(0);
+    }
+}
+
+/* Mobile responsive - Unified and Simplified */
+@media (max-width: 440px) {
+    .toast-container {
+        top: auto;
+        /* Reset top */
+        bottom: 70px;
+        /* Position at bottom */
+        left: 0;
+        right: 0;
+        width: 100%;
+        max-width: none;
+        flex-direction: column-reverse;
+        /* NEW toasts appear above OLD ones */
+        align-items: center;
+        gap: 4px;
+        /* Slight gap between toasts */
+    }
+
+    .toast-item {
+        min-width: 0;
+        width: calc(100% - 40px);
+        /* Leave 20px margin on each side */
+        max-width: none;
+        margin: 0 auto;
+        height: auto !important;
+        /* Remove that 24px fixed height */
+        padding: 7px 8px;
+    }
+
+    /* Animation: Slide UP from bottom */
+    @keyframes slideIn {
+        from {
+            transform: translateY(20px);
+            opacity: 0;
+        }
+
+        to {
+            transform: translateY(0);
+            opacity: 1;
+        }
+    }
+
+    /* Adjust exit animation for mobile */
+    .toast-exit {
+        animation: slideOutMobile 0.3s ease forwards;
+    }
+
+    @keyframes slideOutMobile {
+        from {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        to {
+            transform: translateY(20px);
+            opacity: 0;
+        }
+    }
+
+    /* Disable the desktop stacking/offset logic on mobile */
+    .toast-item:nth-child(n) {
+        transform: none !important;
+        opacity: 1 !important;
+    }
+}
+
+/* Stacking effect - each toast has a slight offset */
+.toast-item:nth-child(1) {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.toast-item:nth-child(2) {
+    transform: translateY(-5px);
+    opacity: 0.95;
+}
+
+.toast-item:nth-child(3) {
+    transform: translateY(-10px);
+    opacity: 0.9;
+}
+
+.toast-item:nth-child(4) {
+    transform: translateY(-15px);
+    opacity: 0.85;
+}
+
+.toast-item:nth-child(5) {
+    transform: translateY(-20px);
+    opacity: 0.8;
+}
+
+/* Hover effect - bring toast forward */
+.toast-item:hover {
+    transform: translateX(-5px) scale(1.02);
+    opacity: 1;
+    box-shadow: 0 8px 20px var(--shadow);
+    z-index: 1;
+}

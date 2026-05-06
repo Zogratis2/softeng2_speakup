@@ -1,0 +1,416 @@
+{
+    "speakup": "SpeakUp",
+    "sidebar": {
+        "home": "Inicio",
+        "reports": "Informes",
+        "speakup": "Nuevo",
+        "notifications": "Notificaciones",
+        "settings": "Configuración",
+        "collapse": "Contraer",
+        "expand": "Expandir"
+    },
+    "common": {
+        "cancel": "Cancelar",
+        "save": "Guardar",
+        "saving": "Guardando...",
+        "you": "Tú"
+    },
+    "crash": {
+        "msg": "¡Vaya! La aplicación se ha bloqueado."
+    },
+    "home": {
+        "header": "Inicio | SpeakUp",
+        "title": "Inicio",
+        "mls": "Mis Informes Recientes",
+        "rs": "Informes Recientes",
+        "search": "Buscar SpeakUp",
+        "vams": "Ver Todos Mis Informes",
+        "vas": "Ver Todos los Informes",
+        "empty_submissions": {
+            "title": "¡Aún no hay informes!",
+            "subtitle": "Crea tu primer informe para verlo aquí",
+            "post": "Crea tu primer informe",
+            "load": "Cargar informes de demostración"
+        },
+        "install": {
+            "title": "Instalar SpeakUp",
+            "ios": {
+                "title": "En iOS",
+                "step1": "Abre SpeakUp en Safari.",
+                "step2": "Si estás en iOS 26 o posterior, toca los tres puntos en la parte inferior.",
+                "step3": "Toca 'Compartir'.",
+                "step4": "En la hoja de compartir, toca 'Agregar a la pantalla de inicio'.",
+                "step5": "Establece el nombre como 'SpeakUp' o el que prefieras.",
+                "step6": "Toca 'Agregar'.",
+                "step7": "¡Ahora puedes acceder a SpeakUp desde la pantalla de inicio!"
+            },
+            "macos": {
+                "title": "En macOS",
+                "step1": "Abre SpeakUp en Safari.",
+                "step2": "Haz clic en 'Compartir'.",
+                "step3": "Haz clic en 'Agregar al Dock'.",
+                "step4": "Establece el nombre como 'SpeakUp' o el que prefieras.",
+                "step5": "Haz clic en 'Agregar'.",
+                "step6": "¡Ahora puedes acceder a SpeakUp desde el Dock!"
+            },
+            "android": {
+                "title": "En Android",
+                "step1": "Abre SpeakUp en Chrome.",
+                "step2": "Toca 'Más'.",
+                "step3": "Toca 'Agregar a la pantalla de inicio'.",
+                "step4": "Toca 'Instalar'.",
+                "step5": "Sigue las instrucciones en pantalla.",
+                "step6": "¡Ahora puedes acceder a SpeakUp desde la pantalla de inicio!"
+            },
+            "win": {
+                "title": "En Windows (usando Chrome)",
+                "step1": "Abre SpeakUp en Chrome.",
+                "step2": "Haz clic en 'Más'.",
+                "step3": "Haz clic en 'Transmitir, guardar y compartir'.",
+                "step4": "Haz clic en 'Instalar página como aplicación'.",
+                "step5": "Sigue las instrucciones en pantalla."
+            },
+            "others": {
+                "title": "¿En un sistema diferente?",
+                "subtitle": "No podemos ayudarte con eso, pero hay innumerables recursos en línea que pueden guiarte."
+            }
+        }
+    },
+    "reports": {
+        "header": "Informes | SpeakUp",
+        "user_search": "Buscar mis informes",
+        "admin_search": "Buscar todos los informes",
+        "user_title": "Mis Informes",
+        "admin_title": "Todos los Informes",
+        "clear": "Limpiar",
+        "selected": "seleccionado",
+        "reports": "informes",
+        "filtered": "(filtrado)"
+    },
+    "report": {
+        "welcome_msg": "Bienvenido al inicio de este informe.",
+        "start_of_convo": "Este es el inicio de tu conversación.",
+        "loading": "Cargando... | SpeakUp",
+        "loaded": "| SpeakUp",
+        "copied": "¡Mensaje copiado al portapapeles!",
+        "goback": "Regresar",
+        "delete_msg_modal": {
+            "title": "¿Eliminar mensaje?",
+            "ays": "¿Estás seguro de que deseas eliminar este mensaje? Esta acción no se puede deshacer.",
+            "delete": "Eliminar",
+            "deleting": "Eliminando...",
+            "cancel": "Cancelar"
+        },
+        "not_found": {
+            "title": "¡Informe no encontrado!",
+            "subtitle": "El informe que buscas no existe.",
+            "return": "Ir al inicio"
+        },
+        "download_file": "Descargar archivo",
+        "msg_deleted": "Mensaje eliminado",
+        "msg_delete_error": "Error al eliminar el mensaje",
+        "settings": "Configuración del informe",
+        "replying_to": "Respondiendo a",
+        "ctx_menu": {
+            "reply": "Responder",
+            "copy": "Copiar al portapapeles",
+            "delete": "Eliminar"
+        },
+        "users": {
+            "you": "Tú",
+            "sus": "Sistema SpeakUp"
+        },
+        "settings_modal": {
+            "title": "Configuración del informe",
+            "status": {
+                "title": "Estado del informe"
+            },
+            "privacy": {
+                "title": "Privacidad"
+            },
+            "share": {
+                "title": "Compartir",
+                "subtitle": "Controla quién ve tus informes. Ten en cuenta que los superadministradores pueden ver todos tus informes.",
+                "remove": "Eliminar a este usuario",
+                "op": "Creador del informe",
+                "add_input": "Añade un usuario ingresando su correo electrónico.",
+                "rus": {
+                    "prompt": "¿Estás seguro de que deseas eliminar a este usuario? Esta acción no se puede deshacer.",
+                    "remove": "Eliminar"
+                }
+            },
+            "danger": {
+                "title": "Zona de riesgo",
+                "desc": "Eliminar permanentemente este informe y todos sus mensajes.",
+                "bttn": "Eliminar informe"
+            }
+        },
+        "reply_bar": {
+            "placeholder": "Escribe un mensaje...",
+            "send": "Enviar"
+        },
+        "toast": {
+            "file_limit": "Algunos archivos superan los 10 MB.",
+            "wait": "Espera...",
+            "send_fail": "Error al enviar el mensaje.",
+            "file_upload_error": "Algunos archivos no se pudieron cargar.",
+            "report_deleted": "Informe eliminado.",
+            "report_delete_fail": "Error al eliminar el informe.",
+            "status_update_fail": "Error al cambiar el estado.",
+            "status": "Estado",
+            "settings_saved": "Configuración guardada.",
+            "settings_fail": "Error al guardar la configuración.",
+            "unf": "¡Usuario no encontrado!",
+            "aha": "¡El usuario ya tiene acceso!",
+            "ua": "¡Usuario añadido!",
+            "ar": "¡Acceso eliminado!",
+            "downloaded": "Descargado",
+            "df": "¡Descarga fallida!"
+        }
+    },
+    "post": {
+        "header": "Nuevo | SpeakUp",
+        "title": "Nuevo",
+        "departments": {
+            "select": "Seleccionar",
+            "facilities": "Instalaciones",
+            "faculty": "Facultad",
+            "itdept": "Departamento de TI",
+            "curriculum": "Plan de estudios",
+            "grading": "Calificaciones",
+            "sdfo": "Oficina de Disciplina y Formación Estudiantil",
+            "cgcc": "Centro de Orientación y Consejería Universitaria",
+            "enrollment": "Inscripción",
+            "speakup": "SpeakUp",
+            "others": "Otros",
+            "announcement": "Anuncio",
+            "all": "Todos los departamentos"
+        },
+        "attached_files": "Archivos adjuntos",
+        "subject": "Asunto",
+        "message": "Mensaje",
+        "attach": "Adjuntar archivos",
+        "sharesettings": "Privacidad",
+        "draft_loaded": "¡Borrador cargado!",
+        "delete": {
+            "delete": "¿Eliminar?",
+            "yes": "Sí",
+            "no": "No"
+        },
+        "share": {
+            "description": "Elige cómo se gestiona tu envío:",
+            "admin_share_to_admin": "Los administradores pueden compartir con otros administradores",
+            "admin_share_to_user": "Los administradores pueden compartir con usuarios regulares",
+            "admin_can_pass": "Los administradores pueden pasar a otros administradores",
+            "user_can_share": "Puedo compartir esto con otros"
+        },
+        "post_guidelines": {
+            "title": "Guías de envío",
+            "subtitle": "'Con gran poder viene gran responsabilidad.' Aquí tienes cómo puedes usar tu voz de manera responsable en SpeakUp y mantener un espacio seguro para todos. Usa esta guía para optimizar tu envío y facilitar que todos te ayuden.",
+            "r1": {
+                "title": "Sé claro y específico",
+                "p1": "Incluye detalles específicos como fechas, horas y ubicaciones",
+                "p2": "Describe lo que sucedió, no solo cómo te sientes al respecto",
+                "p3": "Si reportas un problema de instalaciones, menciona el edificio, piso y número de habitación",
+                "p4": "Para problemas académicos, incluye códigos de curso o nombres de instructores cuando sea relevante"
+            },
+            "r2": {
+                "title": "Mantente respetuoso",
+                "p1": "Usa un lenguaje profesional y respetuoso en todo momento",
+                "p2": "Enfócate en el problema, no en atacar a individuos",
+                "p3": "Recuerda que el personal escolar, administradores y posiblemente otros estudiantes leerán tu informe",
+                "p4": "Evita lenguaje inflamatorio, insultos o ataques personales"
+            },
+            "r3": {
+                "title": "Un problema por informe",
+                "p1": "Envía informes separados para problemas no relacionados",
+                "p2": "Un solo problema es más fácil de rastrear y asignar al departamento correcto",
+                "p3": "Múltiples problemas en un informe pueden pasarse por alto o solo ser atendidos parcialmente",
+                "p4": "Ejemplo: Los problemas de Wi‑Fi en la biblioteca deben ser separados de un problema de calificaciones"
+            },
+            "r4": {
+                "title": "Proporciona evidencia",
+                "p1": "Sube fotos, capturas de pantalla o documentos relevantes",
+                "p2": "Una foto de una instalación rota es más útil que solo describirla",
+                "p3": "Capturas de pantalla de mensajes de error ayudan al TI a solucionar más rápido",
+                "p4": "Documentos con marcas de tiempo añaden credibilidad",
+                "p5": "Recuerda difuminar la información personal de otras personas si es visible"
+            },
+            "r5": {
+                "title": "Sé honesto",
+                "p1": "Siempre proporciona información precisa y honesta",
+                "p2": "Los informes falsos desperdician tiempo y recursos valiosos",
+                "p3": "Pueden retrasar la ayuda a estudiantes que realmente necesitan asistencia",
+                "p4": "La información engañosa puede llevar a soluciones incorrectas"
+            },
+            "r6": {
+                "title": "Respeta la privacidad",
+                "p1": "No compartas información personal de otros sin su consentimiento",
+                "p2": "Evita publicar nombres completos, números de teléfono o direcciones de otros estudiantes o personal",
+                "p3": "Si compartes capturas, difumina nombres y caras de personas no involucradas",
+                "p4": "Protege la privacidad de todas las personas mencionadas en tu informe"
+            },
+            "r7": {
+                "title": "Sé paciente",
+                "p1": "Permite tiempo para la investigación y respuesta",
+                "p2": "Los diferentes problemas toman diferentes tiempos para resolverse",
+                "p3": "Problemas complejos pueden requerir varios departamentos y una investigación más larga",
+                "p4": "Siempre puedes verificar el estado de tu informe y añadir actualizaciones"
+            },
+            "r8": {
+                "title": "Mantente involucrado",
+                "p1": "Responde a las preguntas de seguimiento de los administradores rápidamente",
+                "p2": "Revisa actualizaciones de tu informe",
+                "p3": "Si recibes una solución, confirma si funcionó",
+                "p4": "Los reportantes no responsivos pueden ver sus casos cerrados"
+            },
+            "r9": {
+                "title": "NUNCA compartas información personal sensible",
+                "p1": {
+                    "pr": "❌ NO incluyas:",
+                    "p1": "Contraseñas – de correo, cuentas escolares, redes sociales o cualquier sistema",
+                    "p2": "Números de tarjetas de crédito/débito – o cualquier información financiera",
+                    "p3": "Números de Seguridad Social – o números de identificación gubernamentales",
+                    "p4": "Detalles de cuentas bancarias – números de ruta, números de cuenta",
+                    "p5": "Direcciones de domicilio – a menos que sea absolutamente necesario para el informe",
+                    "p6": "Números de identificación personal (PIN) – para cualquier cosa"
+                },
+                "p2": {
+                    "pr": "✅ Qué hacer en su lugar:",
+                    "p1": "El personal escolar NUNCA pedirá tu contraseña. Si alguien lo hace, repórtalo inmediatamente",
+                    "p2": "Si la información de pago es relevante (p. ej., reportar un problema de facturación), simplemente di 'Me cobraron incorrectamente' sin compartir números de tarjeta",
+                    "p3": "Para verificación de identidad, los administradores usarán otros canales oficiales de la escuela, no pedirán información sensible en los informes",
+                    "p4": "Si no estás seguro de que la información sea segura para compartir, déjala fuera – el personal puede solicitar lo que necesite a través de canales seguros"
+                }
+            },
+            "r10": {
+                "title": "Contenido prohibido",
+                "p1": "Discurso de odio - lenguaje discriminatorio dirigido a raza, religión, género, orientación sexual, discapacidad o cualquier otra característica protegida",
+                "p2": "Acoso o bullying - comportamiento repetido, hostil o intimidatorio hacia individuos o grupos",
+                "p3": "Amenazas o violencia - cualquier lenguaje que sugiera daño a personas o propiedad",
+                "p4": "Actividades ilegales - contenido que promueva o describa actos ilegales",
+                "p5": "Contenido explícito o para adultos - material sexualmente explícito o violencia gráfica",
+                "p6": "Violaciones de derechos de autor - compartir material con copyright sin permiso",
+                "p7": "Spam - publicaciones repetitivas, anuncios o contenido promocional",
+                "p8": "Información falsa - informes deliberadamente engañosos o fabricados"
+            },
+            "r11": {
+                "title": "Consecuencias de las violaciones",
+                "subtitle": "Los informes que violen estas guías pueden:",
+                "p1": "Ser marcados para revisión administrativa",
+                "p2": "Ser editados o eliminados completamente",
+                "p3": "Resultar en restricciones de cuenta temporales o permanentes",
+                "p4": "Ser escalados a la administración escolar o autoridades correspondientes",
+                "p5": "Afectar tu capacidad de enviar informes futuros"
+            },
+            "r12": {
+                "title": "¿Qué hace a un buen informe?",
+                "p1s": "Buen ejemplo:",
+                "p1": "El Wi‑Fi en el área de estudio del tercer piso de la biblioteca (cerca de las ventanas) se ha desconectado cada 10‑15 minutos desde el lunes. He intentado reconectar tanto en mi portátil como en mi teléfono, y el problema persiste incluso fuera de horas pico. Esto hace imposible asistir a mis clases de Zoom.",
+                "p2s": "Ejemplo pobre:",
+                "p2": "Wi‑Fi es terrible. Por favor, arréglalo."
+            },
+            "r13": {
+                "title": "Por qué estas guías son importantes",
+                "p1s": "Para ti",
+                "p1": ": Los informes claros y respetuosos obtienen respuestas más rápidas y precisas",
+                "p2s": "Para el personal",
+                "p2": ": La información completa les ayuda a resolver problemas eficientemente",
+                "p3s": "Para la comunidad",
+                "p3": ": Todos merecen una plataforma segura y respetuosa para expresar inquietudes",
+                "p4s": "Para la escuela",
+                "p4": ": Ayuda a priorizar recursos donde más se necesitan",
+                "gotit": "¡Entendido!"
+            }
+        },
+        "save": "Guardar en borradores",
+            "post": "Publicar",
+            "warning": "Los archivos subidos pueden tener un máximo de 10 MB en total. Los tipos de archivo deben ser solo PNG, JPG, PDF o TXT. Asegúrate de que tu envío cumpla con las directrices de tu organización.",
+            "warning_link": "Ver guías de envío",
+            "announcement_warning": "Ten en cuenta que todos en SpeakUp pueden ver los anuncios que publiques.",
+            "drafts_header": "Borradores",
+            "drafts_warning": "Los borradores se almacenan localmente. Eliminar tus cookies borrará todos tus borradores.",
+            "profanity_title": "Quizás quieras editar tu envío.",
+            "profanity_body": "Nuestra misión con SpeakUp es dar a todos el poder de amplificar sus voces, pero con gran poder viene gran responsabilidad, por lo que te animamos a hablar de manera responsable.",
+            "profanity_post": "Publicar de todos modos",
+            "edit": "Editar envío",
+            "select_department_error": "¡Selecciona un departamento primero!",
+            "subject_error": "¡Introduce un asunto primero!!",
+            "message_error": "¡Introduce un mensaje primero!",
+            "checking": "Espera...",
+            "posting": "Hablando...",
+            "submit_error": "Algo salió mal al enviar tu informe. Inténtalo de nuevo más tarde.",
+            "profanity_check_error": "Algo salió mal al escanear el lenguaje."
+    },
+    "notifications": {
+        "header": "Notificaciones | SpeakUp",
+        "title": "Notificaciones",
+        "empty": {
+            "title": "Aún no hay notificaciones",
+            "subtitle": "Serás notificado cuando un administrador responda o el estado de tu informe cambie."
+        }
+    },
+    "settings": {
+        "header": "Configuración | SpeakUp",
+        "title": "Configuración",
+        "section": {
+            "account": "Cuenta",
+            "preferences": "Preferencias",
+            "session": "Sesión"
+        },
+        "email": {
+            "title": "Correo electrónico",
+            "subtitle": "Esta cuenta está vinculada a tu cuenta de Google. No puedes cambiar tu correo electrónico."
+        },
+        "password": {
+            "title": "Contraseña",
+            "subtitle": "Esta cuenta está vinculada a tu cuenta de Google. Puedes cambiar tu contraseña a través de la configuración de la cuenta de Google."
+        },
+        "theme": {
+            "title": "Tema",
+            "subtitle": {
+                "light": "Claro",
+                "dark": "Oscuro"
+            }
+        },
+        "language": {
+            "title": "Idioma",
+            "note": "* Los idiomas distintos al inglés están traducidos automáticamente y aún no están 100 % terminados."
+        },
+        "notifications": {
+            "title": "Notificaciones",
+            "by_app": "Notificarme en SpeakUp",
+            "by_mail": "Notificarme por correo electrónico"
+        },
+        "signout": {
+            "title": "Cerrar sesión",
+            "modal": {
+                "title": "Cerrar sesión",
+                "subtitle": "¿Estás seguro de que deseas cerrar sesión? Puedes iniciar sesión nuevamente en cualquier momento.",
+                "logout": "Cerrar sesión",
+                "cancel": "Cancelar"
+            }
+        },
+        "delete_account": {
+            "title": "Eliminar cuenta",
+            "subtitle": "Eliminar tu cuenta borrará todos sus datos en SpeakUp. Esta acción no se puede deshacer."
+        }
+    },
+    "splash": {
+        "dyk": "¿Sabías que?",
+        "source": "Los datos curiosos provienen de Science Focus.",
+        "load_info": "¿Está tardando mucho en cargar? Prueba desactivar tus bloqueadores de anuncios."
+    },
+    "submission": {
+        "status": {
+            "status": "Estado",
+            "submitted": "Enviado",
+            "in_progress": "En progreso",
+            "resolved": "Resuelto",
+            "rejected": "Rechazado",
+            "Escalated": "Escalado",
+            "under_review": "En revisión",
+            "all": "Todos los estados"
+        }
+    }
+}

@@ -1,0 +1,51 @@
+.splash {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: var(--bg-primary);
+    overflow-y: hidden;
+    padding: 20px;
+}
+
+.fact {
+    opacity: 0.6;
+    font-size: 0.9rem;
+    text-align: center;
+    padding: 0;
+    color: var(--text-primary);
+    overflow-y: hidden;
+    bottom: 0;
+}
+
+.splash-source-link {
+    color: var(--button-primary-fill);
+}
+
+.splash-fact-cont {
+    display: flex;
+    align-items: top;
+    justify-content: center;
+    bottom: 0;
+    max-width: 100%;
+    overflow-y: hidden;
+    flex: 1.25;
+}
+
+/* Add to your existing SplashScreen.css */
+
+.splashLogoCont {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 120px;
+    flex: 3;
+    overflow-y: hidden;
+}
+
+.splashLoadingMsg {
+    padding: 0;
+    margin: 0;
+}

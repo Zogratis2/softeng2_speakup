@@ -1,0 +1,417 @@
+{
+    "speakup": "SpeakUp",
+    "sidebar": {
+        "home": "Home",
+        "reports": "Reports",
+        "speakup": "New",
+        "notifications": "Notifications",
+        "settings": "Settings",
+        "collapse": "Collapse",
+        "expand": "Expand"
+    },
+    "common": {
+        "cancel": "Cancel",
+        "save": "Save",
+        "saving": "Saving...",
+        "you": "You"
+    },
+    "crash": {
+        "msg": "Oops! The app crashed."
+    },
+    "home": {
+        "header": "Home | SpeakUp",
+        "title": "Home",
+        "mls": "My Recent Reports",
+        "rs": "Recent Reports",
+        "search": "Search SpeakUp",
+        "vams": "View All My Reports",
+        "vas": "View All Reports",
+        "empty_submissions": {
+            "title": "No reports yet!",
+            "subtitle": "Create your first report to see it here",
+            "post": "Create your first report",
+            "load": "Load demo reports"
+        },
+        "install": {
+            "title": "Install SpeakUp",
+            "ios": {
+                "title": "On iOS",
+                "step1": "Open SpeakUp in Safari.",
+                "step2": "If you're on iOS 26 or later, tap the three dots at the bottom.",
+                "step3": "Tap 'Share'.",
+                "step4": "On the share sheet, tap 'Add to Home Screen'.",
+                "step5": "Set the name to 'SpeakUp' or whatever you like.",
+                "step6": "Tap 'Add'.",
+                "step7": "You can now access SpeakUp from the Home Screen!"
+            },
+            "macos": {
+                "title": "On macOS",
+                "step1": "Open SpeakUp in Safari.",
+                "step2": "Click 'Share'.",
+                "step3": "Click 'Add to Dock'.",
+                "step4": "Set the name to 'SpeakUp' or whatever you like.",
+                "step5": "Click 'Add'.",
+                "step6": "You can now access SpeakUp from the Dock!"
+            },
+            "android": {
+                "title": "On Android",
+                "step1": "Open SpeakUp in Chrome.",
+                "step2": "Tap 'More'.",
+                "step3": "Tap 'Add to Home Screen'.",
+                "step4": "Tap 'Install'.",
+                "step5": "Follow the on-screen instructions.",
+                "step6": "You can now access SpeakUp from the Home Screen!"
+            },
+            "win": {
+                "title": "On Windows (using Chrome)",
+                "step1": "Open SpeakUp in Chrome.",
+                "step2": "Click 'More'.",
+                "step3": "Click 'Cast, save, and share'.",
+                "step4": "Click 'Install page as app'.",
+                "step5": "Follow the on-screen instructions."
+            },
+            "others": {
+                "title": "On a different system?",
+                "subtitle": "We can't help you with that, but there are countless resources online that can guide you."
+            }
+        }
+    },
+    "reports": {
+        "header": "Reports | SpeakUp",
+        "user_search": "Search My Reports",
+        "admin_search": "Search All Reports",
+        "user_title": "My Reports",
+        "admin_title": "All Reports",
+        "clear": "Clear",
+        "selected": "selected",
+        "reports": "reports",
+        "filtered": "(filtered)"
+    },
+    "report": {
+        "welcome_msg": "Welcome to the beginning of this report.",
+        "start_of_convo": "This is the start of your conversation.",
+        "loading": "Loading... | SpeakUp",
+        "loaded": "| SpeakUp",
+        "copied": "Message copied to clipboard!",
+        "goback": "Go back",
+        "delete_msg_modal": {
+            "title": "Delete Message?",
+            "ays": "Are you sure you want to delete this message? This action cannot be undone.",
+            "delete": "Delete",
+            "deleting": "Deleting...",
+            "cancel": "Cancel"
+        },
+        "not_found": {
+            "title": "Report not found!",
+            "subtitle": "The report you're looking for does not exist.",
+            "return": "Go Home"
+        },
+        "download_file": "Download File",
+        "msg_deleted": "Message deleted",
+        "msg_delete_error": "Failed to delete message",
+        "settings": "Report Settings",
+        "replying_to": "Replying to",
+        "ctx_menu": {
+            "reply": "Reply",
+            "copy": "Copy to Clipboard",
+            "delete": "Delete"
+        },
+        "users": {
+            "you": "You",
+            "sus": "SpeakUp System"
+        },
+        "settings_modal": {
+            "title": "Report Settings",
+            "status": {
+                "title": "Report Status"
+            },
+            "privacy": {
+                "title": "Privacy"
+            },
+            "share": {
+                "title": "Share",
+                "subtitle": "Control who sees your reports. Take note that super admins can see all your reports.",
+                "remove": "Remove this user",
+                "op": "Report creator",
+                "add_input": "Add a user by entering their email.",
+                "rus": {
+                    "prompt": "Are you sure you want to remove this user? This action cannot be undone.",
+                    "remove": "Remove"
+                }
+            },
+            "danger": {
+                "title": "Danger Zone",
+                "desc": "Permanently remove this report and all its messages.",
+                "bttn": "Delete Report"
+            }
+        },
+        "reply_bar": {
+            "placeholder": "Write a message...",
+            "send": "Send"
+        },
+        "toast": {
+            "file_limit": "Some files exceed 10MB.",
+            "wait": "Hold on...",
+            "send_fail": "Failed to send message.",
+            "file_upload_error": "Some files failed to upload.",
+            "report_deleted": "Report deleted.",
+            "report_delete_fail": "Failed to delete report.",
+            "status_update_fail": "Failed to change status.",
+            "status": "Status",
+            "settings_saved": "Settings saved.",
+            "settings_fail": "Failed to save settings.",
+            "unf": "User not found!",
+            "aha": "User already has access!",
+            "ua": "User added!",
+            "ar": "Access removed!",
+            "downloaded": "Downloaded",
+            "df": "Download failed!"
+        }
+    },
+    "post": {
+        "header": "New | SpeakUp",
+        "title": "New",
+        "departments": {
+            "select": "Select",
+            "facilities": "Facilities",
+            "faculty": "Faculty",
+            "itdept": "IT Department",
+            "curriculum": "Curriculum",
+            "grading": "Grading",
+            "sdfo": "Student Discipline and Formation Office",
+            "cgcc": "College Guidance and Counseling Center",
+            "enrollment": "Enrollment",
+            "speakup": "SpeakUp",
+            "others": "Others",
+            "announcement": "Announcement",
+            "all": "All Departments"
+        },
+        "attached_files": "Attached Files",
+        "subject": "Subject",
+        "message": "Message",
+        "attach": "Attach Files",
+        "sharesettings": "Privacy",
+        "draft_loaded": "Draft loaded!",
+        "delete": {
+            "delete": "Delete?",
+            "yes": "Yes",
+            "no": "No"
+        },
+        "share": {
+            "description": "Choose how your submission is managed:",
+            "admin_share_to_admin": "Admins can share to other admins",
+            "admin_share_to_user": "Admins can share to regular users",
+            "admin_can_pass": "Admins can pass to other admins",
+            "user_can_share": "I can share this to others"
+        },
+        "post_guidelines": {
+            "title": "Submission Guidelines",
+            "subtitle": "'With great power comes great responsibility.' Here's how you can use your voice responsibly on SpeakUp and maintain a safe space for everyone! Use this guide to help optimize your submission to make it easier for everyone to help you.",
+
+            "r1": {
+                "title": "Be Clear and Specific",
+                "p1": "Include specific details like dates, times, and locations",
+                "p2": "Describe what happened, not just how you feel about it",
+                "p3": "If reporting a facility issue, mention which building, floor, room number",
+                "p4": "For academic concerns, include course codes or instructor names when relevant"
+            },
+            "r2": {
+                "title": "Stay Respectful",
+                "p1": "Use professional, respectful language at all times",
+                "p2": "Focus on the issue, not attacking individuals",
+                "p3": "Remember that school staff, administrators, and possibly other students will read your report",
+                "p4": "Avoid inflammatory language, name-calling, or personal attacks"
+            },
+            "r3": {
+                "title": "One Issue Per Report",
+                "p1": "Submit separate reports for unrelated issues",
+                "p2": "A single issue is easier to track and assign to the right department",
+                "p3": "Multiple issues in one report may get overlooked or only partially addressed",
+                "p4": "Example: Wi-Fi problems in the library should be separate from a grading concern"
+            },
+            "r4": {
+                "title": "Provide Evidence",
+                "p1": "Upload relevant photos, screenshots, or documents",
+                "p2": "A picture of a broken facility is more helpful than just describing it",
+                "p3": "Screenshots of error messages help IT troubleshoot faster",
+                "p4": "Documents with timestamps add credibility",
+                "p5": "Remember to blur out other people's personal information if visible"
+            },
+            "r5": {
+                "title": "Be Truthful",
+                "p1": "Always provide accurate and honest information",
+                "p2": "False reports waste valuable time and resources",
+                "p3": "They can delay help for students who genuinely need assistance",
+                "p4": "Misleading information can lead to incorrect solutions"
+            },
+            "r6": {
+                "title": "Respect Privacy",
+                "p1": "Do not share personal information about others without consent",
+                "p2": "Avoid posting full names, phone numbers, or addresses of other students or staff",
+                "p3": "If sharing screenshots, blur out names and faces of uninvolved individuals",
+                "p4": "Protect the privacy of everyone mentioned in your report"
+            },
+            "r7": {
+                "title": "Be Patient",
+                "p1": "Allow time for investigation and response",
+                "p2": "Different issues take different amounts of time to resolve",
+                "p3": "Complex problems may require multiple departments and longer investigation",
+                "p4": "You can always check the status of your report and add updates"
+            },
+            "r8": {
+                "title": "Stay Engaged",
+                "p1": "Respond to follow-up questions from administrators promptly",
+                "p2": "Check back for updates on your report",
+                "p3": "If you receive a solution, confirm whether it worked",
+                "p4": "Unresponsive reporters may have their cases closed"
+            },
+            "r9": {
+                "title": "NEVER Share Sensitive Personal Information",
+                "p1": {
+                    "pr": "❌ Do NOT include:",
+                    "p1": "Passwords – for email, school accounts, social media, or any system",
+                    "p2": "Credit/debit card numbers – or any financial account information",
+                    "p3": "Social Security numbers – or government ID numbers",
+                    "p4": "Bank account details – routing numbers, account numbers",
+                    "p5": "Home addresses – unless absolutely necessary for the report",
+                    "p6": "Personal identification numbers (PINs) – for anything"
+                },
+                "p2": {
+                    "pr": "✅ What to do instead:",
+                    "p1": "School staff will NEVER ask for your password. If someone does, report it immediately",
+                    "p2": "If payment information is relevant (e.g., reporting a billing issue), just say 'I was charged incorrectly' without sharing card numbers",
+                    "p3": "For identity verification, administrators will use other official school channels, not ask for sensitive info in reports",
+                    "p4": "If you're unsure whether information is safe to share, leave it out – staff can ask for what they need through other secure channels"
+                }
+            },
+            "r10": {
+                "title": "Prohibited Content",
+                "p1": "Hate Speech - discriminatory language targeting race, religion, gender, sexual orientation, disability, or any other protected characteristic",
+                "p2": "Harassment or bullying - repeated, hostile, or intimidating behavior toward individuals or groups",
+                "p3": "Threats or violence - any language suggesting harm to people or property",
+                "p4": "Illegal activities - content promoting or describing illegal acts",
+                "p5": "Explicit or adult content - sexually explicit material or graphic violence",
+                "p6": "Copyright violations - sharing copyrighted material without permission",
+                "p7": "Spam - repetitive posts, advertisements, or promotional content",
+                "p8": "False information - knowingly misleading or fabricated reports"
+            },
+            "r11": {
+                "title": "Consequences of Violations",
+                "subtitle": "Reports that violate these guidelines may:",
+                "p1": "Be flagged for administrative review",
+                "p2": "Be edited or removed entirely",
+                "p3": "Result in temporary or permanent account restrictions",
+                "p4": "Be escalated to school administration or appropriate authorities",
+                "p5": "Affect your ability to submit future reports"
+            },
+            "r12": {
+                "title": "What Makes a Good Report?",
+                "p1s": "Good Example:",
+                "p1": "The Wi-Fi in the library's third-floor study area (near the windows) has been disconnecting every 10-15 minutes since Monday. I've tried reconnecting on both my laptop and phone, and the issue persists even during non-peak hours. This makes it impossible to attend my Zoom classes.",
+                "p2s": "Poor Example:",
+                "p2": "Wi-Fi sucks. Fix it please."
+            },
+            "r13": {
+                "title": "Why These Guidelines Matter",
+                "p1s": "For you",
+                "p1": ": Clear, respectful reports get faster, more accurate responses",
+                "p2s": "For staff",
+                "p2": ": Complete information helps them solve problems efficiently",
+                "p3s": "For the community",
+                "p3": ": Everyone deserves a safe, respectful platform to voice concerns",
+                "p4s": "For the school",
+                "p4": ": Helps prioritize resources where they're needed most"
+            },
+            "gotit": "Got it!"
+        },
+        "save": "Save to Drafts",
+        "post": "Post",
+        "warning": "Uploaded files can only be up to 10MB total. File types must be PNG, JPG, PDF, or TXT only. Make sure your submission adheres to your organization’s guidelines.",
+        "warning_link": "View submission guidelines",
+        "announcement_warning": "Take note that everyone on SpeakUp can see the announcements you post.",
+        "drafts_header": "Drafts",
+        "drafts_warning": "Drafts are stored locally. Clearing your cookies will delete all your drafts.",
+        "profanity_title": "You might want to edit your submission.",
+        "profanity_body": "Our mission with SpeakUp is to give everyone the power to amplify their voices—but with great power comes great responsibility, so we encourage you to speak up responsibly.",
+        "profanity_post": "Post Anyway",
+        "edit": "Edit Submission",
+        "select_department_error": "Select a department first!",
+        "subject_error": "Enter a subject first!!",
+        "message_error": "Enter a message first!",
+        "checking": "Hold on...",
+        "posting": "Speaking Up...",
+        "submit_error": "Something went wrong submitting your report. Try again later.",
+        "profanity_check_error": "Something went wrong scanning for language."
+    },
+    "notifications": {
+        "header": "Notifications | SpeakUp",
+        "title": "Notifications",
+        "empty": {
+            "title": "No notifications yet",
+            "subtitle": "You'll be notified when an admin replies or your report status changes."
+        }
+    },
+    "settings": {
+        "header": "Settings | SpeakUp",
+        "title": "Settings",
+        "section": {
+            "account": "Account",
+            "preferences": "Preferences",
+            "session": "Session"
+        },
+        "email": {
+            "title": "Email",
+            "subtitle": "This account is linked to your Google account. You cannot change your email."
+        },
+        "password": {
+            "title": "Password",
+            "subtitle": "This account is linked to your Google account. You may change your password through Google Account settings."
+        },
+        "theme": {
+            "title": "Theme",
+            "subtitle": {
+                "light": "Light",
+                "dark": "Dark"
+            }
+        },
+        "language": {
+            "title": "Language",
+            "note": "* Languages other than English are machine translated and not 100% finished yet."
+        },
+        "notifications": {
+            "title": "Notifications",
+            "by_app": "Notify me on SpeakUp",
+            "by_mail": "Notify me by email"
+        },
+        "signout": {
+            "title": "Log out",
+            "modal": {
+                "title": "Log out",
+                "subtitle": "Are you sure you want to log out? You can log in again at any time.",
+                "logout": "Log out",
+                "cancel": "Cancel"
+            }
+        },
+        "delete_account": {
+            "title": "Delete Account",
+            "subtitle": "Deleting your account will delete all of its data on SpeakUp. This action cannot be undone."
+        }
+    },
+    "splash": {
+        "dyk": "Did you know?",
+        "source": "Fun facts are sourced from Science Focus.",
+        "load_info": "Taking too long to load? Try disabling your adblockers."
+    },
+    "submission": {
+        "status": {
+            "status": "Status",
+            "submitted": "Submitted",
+            "in_progress": "In Progress",
+            "resolved": "Resolved",
+            "rejected": "Rejected",
+            "escalated": "Escalated",
+            "under_review": "Under Review",
+            "all": "All Status"
+        }
+    }
+}

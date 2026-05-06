@@ -1,0 +1,109 @@
+@import url("../Colors.css");
+
+.button {
+    padding: 10px 16px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    width: auto;
+    max-width: fit-content;
+
+    appearance: none;
+    border: none;
+    outline: none;
+
+    cursor: pointer;
+    transition: 0.25s ease-in-out;
+}
+
+.button:hover {
+    box-shadow: 0 0 3px 1px var(--shadow);
+    transition: 0.25s ease-in-out;
+}
+
+.button p {
+    margin: 0;
+    display: flex;
+}
+
+.button.warn {
+    background-color: var(--error);
+    color: var(--button-primary-text);
+}
+
+.primary {
+    background-color: var(--button-primary-fill);
+    color: var(--button-primary-text);
+    transition: ease-in-out 0.2s;
+    font-weight: 600;
+}
+
+.secondary {
+    background-color: var(--button-secondary-fill);
+    color: var(--button-secondary-text);
+    transition: ease-in-out 0.2s;
+}
+
+.disabled {
+    opacity: 0.5;
+    cursor: not-allowed !important;
+    user-select: none !important;
+}
+
+.disabled:hover {
+    box-shadow: none !important;
+}
+
+.nav-link {
+    background-color: #ffffff;
+    color: #13678A;
+    box-shadow: none !important;
+}
+
+.nav-link.active {
+    background-color: #13678A;
+    color: #DAFDBA;
+    box-shadow: none !important;
+}
+
+.button-text {
+    margin: 0;
+    display: flex;
+    align-self: center;
+}
+
+.outline-only {
+    box-shadow: none !important;
+    border: 2px solid #13678A;
+    border-radius: 25px !important;
+    color: #13678A;
+}
+
+.no-shadow {
+    box-shadow: none !important;
+}
+
+.square {
+    aspect-ratio: 1 !important;
+    height: 40px !important;
+}
+
+.icon-only-p {
+    font-size: 16px;
+}
+
+.button-inner {
+    gap: 0.5rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.button.wide {
+    width: 100% !important;
+    max-width: none !important;
+}

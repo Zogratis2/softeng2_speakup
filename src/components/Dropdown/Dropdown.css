@@ -1,0 +1,71 @@
+.dropdown-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.dropdown-toggle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+    background-color: var(--card);
+    border-radius: 8px;
+    cursor: pointer;
+    user-select: none;
+    transition: 0.2s ease-in-out;
+}
+
+.dropdown-toggle:hover {
+    background-color: var(--card-hover);
+    transition: 0.2s ease-in-out;
+}
+
+.dropdown-arrow {
+    font-size: 12px;
+    transition: transform 0.2s ease;
+}
+
+.dropdown-arrow.open {
+    transform: rotate(180deg);
+}
+
+.dropdown-cont {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    background-color: var(--card);
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    max-height: 200px;
+    overflow-y: auto;
+    margin-top: 8px;
+}
+
+.dropdown-cont.collapsed {
+    display: none;
+}
+
+.dropdown-cont.expanded {
+    display: block;
+}
+
+.dropdown-selection {
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.dropdown-selection:hover {
+    background-color: var(--card-hover);
+    transition: 0.2s ease-in-out;
+}
+
+.dropdown-selection.selected {
+    background-color: var(--button-primary-fill);
+    color: var(--button-primary-text);
+}

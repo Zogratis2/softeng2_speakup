@@ -1,0 +1,417 @@
+{
+    "speakup": "SpeakUp",
+    "sidebar": {
+        "home": "Tahanan",
+        "reports": "Ulat",
+        "speakup": "Bago",
+        "notifications": "Mga Notipikasyon",
+        "settings": "Mga Setting",
+        "collapse": "I-urong",
+        "expand": "Palawakin"
+    },
+    "common": {
+        "cancel": "Kanselahin",
+        "save": "I-save",
+        "saving": "Sinusulat...",
+        "you": "Ikaw"
+    },
+    "crash": {
+        "msg": "Oops! Nag-crash ang app."
+    },
+    "home": {
+        "header": "Tahanan | SpeakUp",
+        "title": "Tahanan",
+        "mls": "Aking Mga Kamakailang Ulat",
+        "rs": "Kamakailang Ulat",
+        "search": "Hanapin ang SpeakUp",
+        "vams": "Tingnan Lahat ng Aking Ulat",
+        "vas": "Tingnan Lahat ng Ulat",
+        "empty_submissions": {
+            "title": "Wala pang ulat!",
+            "subtitle": "Gumawa ng iyong unang ulat upang makita ito dito",
+            "post": "Gumawa ng iyong unang ulat",
+            "load": "I-load ang demo na mga ulat"
+        },
+        "install": {
+            "title": "I-install ang SpeakUp",
+            "ios": {
+                "title": "Sa iOS",
+                "step1": "Buksan ang SpeakUp sa Safari.",
+                "step2": "Kung nasa iOS 26 o mas bago ka, pindutin ang tatlong tuldok sa ibaba.",
+                "step3": "Pindutin ang 'Ibahagi'.",
+                "step4": "Sa share sheet, pindutin ang 'Idagdag sa Home Screen'.",
+                "step5": "Itakda ang pangalan sa 'SpeakUp' o anumang gusto mo.",
+                "step6": "Pindutin ang 'Idagdag'.",
+                "step7": "Maaari mo na ngayong ma-access ang SpeakUp mula sa Home Screen!"
+            },
+            "macos": {
+                "title": "Sa macOS",
+                "step1": "Buksan ang SpeakUp sa Safari.",
+                "step2": "I-click ang 'Ibahagi'.",
+                "step3": "I-click ang 'Idagdag sa Dock'.",
+                "step4": "Itakda ang pangalan sa 'SpeakUp' o anumang gusto mo.",
+                "step5": "I-click ang 'Idagdag'.",
+                "step6": "Maaari mo na ngayong ma-access ang SpeakUp mula sa Dock!"
+            },
+            "android": {
+                "title": "Sa Android",
+                "step1": "Buksan ang SpeakUp sa Chrome.",
+                "step2": "Pindutin ang 'Higit Pa'.",
+                "step3": "Pindutin ang 'Add to Home Screen'.",
+                "step4": "Pindutin ang 'I-install'.",
+                "step5": "Sundin ang mga tagubilin sa screen.",
+                "step6": "Maaari mo na ngayong ma-access ang SpeakUp mula sa Home Screen!"
+            },
+            "win": {
+                "title": "Sa Windows (gamit ang Chrome)",
+                "step1": "Buksan ang SpeakUp sa Chrome.",
+                "step2": "I-click ang 'Higit Pa'.",
+                "step3": "I-click ang 'I-cast, i-save, at ibahagi'.",
+                "step4": "I-click ang 'I-install ang pahina bilang app'.",
+                "step5": "Sundin ang mga tagubilin sa screen."
+            },
+            "others": {
+                "title": "Sa ibang sistema?",
+                "subtitle": "Hindi namin kayo matutulungan doon, ngunit maraming mapagkukunan online na maaaring maggabay."
+            }
+        }
+    },
+    "reports": {
+        "header": "Ulat | SpeakUp",
+        "user_search": "Hanapin ang Aking Mga Ulat",
+        "admin_search": "Hanapin ang Lahat ng Ulat",
+        "user_title": "Aking Mga Ulat",
+        "admin_title": "Lahat ng Ulat",
+        "clear": "I-clear",
+        "selected": "napili",
+        "reports": "mga ulat",
+        "filtered": "(naka-filter)"
+    },
+    "report": {
+        "welcome_msg": "Maligayang pagdating sa simula ng ulat na ito.",
+        "start_of_convo": "Ito ang simula ng iyong pag-uusap.",
+        "loading": "Naglo-load... | SpeakUp",
+        "loaded": "| SpeakUp",
+        "copied": "Kopyado ang mensahe sa clipboard!",
+        "goback": "Bumalik",
+        "delete_msg_modal": {
+            "title": "Tanggalin ang Mensahe?",
+            "ays": "Sigurado ka bang gusto mong tanggalin ang mensaheng ito? Hindi na ito maibabalik.",
+            "delete": "Tanggalin",
+            "deleting": "Tinanggal...",
+            "cancel": "Kanselahin"
+        },
+        "not_found": {
+            "title": "Hindi nakita ang ulat!",
+            "subtitle": "Ang ulat na hinahanap mo ay wala.",
+            "return": "Bumalik sa Tahanan"
+        },
+        "download_file": "I-download ang File",
+        "msg_deleted": "Nabura ang mensahe",
+        "msg_delete_error": "Nabigong burahin ang mensahe",
+        "settings": "Mga Setting ng Ulat",
+        "replying_to": "Sumasagot kay",
+        "ctx_menu": {
+            "reply": "Sumagot",
+            "copy": "Kopyahin sa Clipboard",
+            "delete": "Tanggalin"
+        },
+        "users": {
+            "you": "Ikaw",
+            "sus": "Sistema ng SpeakUp"
+        },
+        "settings_modal": {
+            "title": "Mga Setting ng Ulat",
+            "status": {
+                "title": "Katayuan ng Ulat"
+            },
+            "privacy": {
+                "title": "Pribasiya"
+            },
+            "share": {
+                "title": "Ibahagi",
+                "subtitle": "Kontrolin kung sino ang makakakita ng iyong mga ulat. Tandaan na ang mga super admin ay makakakita ng lahat ng iyong ulat.",
+                "remove": "Alisin ang user na ito",
+                "op": "Tagalikha ng ulat",
+                "add_input": "Magdagdag ng user sa pamamagitan ng paglagay ng kanilang email.",
+                "rus": {
+                    "prompt": "Sigurado ka bang gusto mong alisin ang user na ito? Hindi na ito maibabalik.",
+                    "remove": "Alisin"
+                }
+            },
+            "danger": {
+                "title": "Delikadong Lugar",
+                "desc": "Permanently alisin ang ulat na ito at lahat ng mensahe nito.",
+                "bttn": "Tanggalin ang Ulat"
+            }
+        },
+        "reply_bar": {
+            "placeholder": "Sumulat ng mensahe...",
+            "send": "Ipadala"
+        },
+        "toast": {
+            "file_limit": "May mga file na lumampas sa 10MB.",
+            "wait": "Sandali...",
+            "send_fail": "Nabigong ipadala ang mensahe.",
+            "file_upload_error": "May mga file na hindi na-upload.",
+            "report_deleted": "Nabura ang ulat.",
+            "report_delete_fail": "Nabigong tanggalin ang ulat.",
+            "status_update_fail": "Nabigong baguhin ang katayuan.",
+            "status": "Katayuan",
+            "settings_saved": "Naisave ang mga setting.",
+            "settings_fail": "Nabigong i-save ang mga setting.",
+            "unf": "Hindi nakita ang user!",
+            "aha": "May access na ang user!",
+            "ua": "Idinagdag ang user!",
+            "ar": "Tinanggal ang access!",
+            "downloaded": "Na-download",
+            "df": "Nabigong i-download!"
+        }
+    },
+    "post": {
+        "header": "Bago | SpeakUp",
+        "title": "Bago",
+        "departments": {
+            "select": "Piliin",
+            "facilities": "Pasilidad",
+            "faculty": "Kawani",
+            "itdept": "Kagawaran ng IT",
+            "curriculum": "Kurikulum",
+            "grading": "Pagmamarka",
+            "sdfo": "Opisina ng Disiplina at Pagsasanay ng Mag-aaral",
+            "cgcc": "Sentro ng Patnubay at Pagkonsulta ng Kolehiyo",
+            "enrollment": "Pag-enroll",
+            "speakup": "SpeakUp",
+            "others": "Iba pa",
+            "announcement": "Anunsyo",
+            "all": "Lahat ng Departamento"
+        },
+        "attached_files": "Kalakip na mga File",
+        "subject": "Paksa",
+        "message": "Mensahe",
+        "attach": "Mag-attach ng mga File",
+        "sharesettings": "Pribasiya",
+        "draft_loaded": "Naload ang Draft!",
+        "delete": {
+            "delete": "Tanggalin?",
+            "yes": "Oo",
+            "no": "Hindi"
+        },
+        "share": {
+            "description": "Piliin kung paano pamamahalaan ang iyong pagsumite:",
+            "admin_share_to_admin": "Maaaring mag-share ang admin sa ibang admin",
+            "admin_share_to_user": "Maaaring mag-share ang admin sa regular na user",
+            "admin_can_pass": "Maaaring ipasa ng admin sa ibang admin",
+            "user_can_share": "Maaari kong i-share ito sa iba"
+        },
+        "post_guidelines": {
+            "title": "Patnubay sa Pagsusumite",
+            "subtitle": "'Kasama ng malaking kapangyarihan ay malaking responsibilidad.' Narito kung paano mong magagamit nang responsable ang iyong boses sa SpeakUp at mapanatili ang isang ligtas na espasyo para sa lahat! Gamitin ang gabay na ito upang mapabuti ang iyong pagsusumite at mapadali ang pagtulong ng iba sa iyo.",
+            "r1": {
+                "title": "Maging Malinaw at Tiyak",
+                "p1": "Isama ang tiyak na detalye tulad ng petsa, oras, at lokasyon",
+                "p2": "Ilarawan kung ano ang nangyari, hindi lang kung ano ang nararamdaman mo",
+                "p3": "Kung nag-uulat ng isyu sa pasilidad, banggitin kung aling gusali, palapag, o numero ng kuwarto",
+                "p4": "Para sa akademikong alalahanin, isama ang mga code ng kurso o pangalan ng guro kung naaangkop"
+            },
+            "r2": {
+                "title": "Manatiling Magalang",
+                "p1": "Gumamit ng propesyonal, magalang na wika sa lahat ng oras",
+                "p2": "Magpokus sa isyu, hindi sa pag-atake sa indibidwal",
+                "p3": "Tandaan na ang staff ng paaralan, administrador, at posibleng ibang estudyante ay magbabasa ng iyong ulat",
+                "p4": "Iwasan ang mapusok na wika, pang-aalipusta, o personal na pag-atake"
+            },
+            "r3": {
+                "title": "Isang Isyu Bawat Ulat",
+                "p1": "Magsumite ng hiwalay na ulat para sa hindi magkakaugnay na isyu",
+                "p2": "Mas madaling subaybayan at i-assign sa tamang departamento ang isang isyu",
+                "p3": "Maaaring hindi mapansin o bahagyang matugunan ang maraming isyu sa isang ulat",
+                "p4": "Halimbawa: Ang problema sa Wi-Fi sa library ay dapat hiwalay sa isyu sa pagmamarka"
+            },
+            "r4": {
+                "title": "Magbigay ng Katibayan",
+                "p1": "Mag-upload ng kaugnay na larawan, screenshot, o dokumento",
+                "p2": "Mas kapaki-pakinabang ang larawan ng sirang pasilidad kaysa sa paglalarawan lamang",
+                "p3": "Ang screenshot ng error message ay nakakatulong sa IT na mag-troubleshoot nang mas mabilis",
+                "p4": "Ang mga dokumentong may timestamp ay nagdadagdag ng kredibilidad",
+                "p5": "Tandaan na i-blur ang personal na impormasyon ng iba kung ito ay nakikita"
+            },
+            "r5": {
+                "title": "Maging Totoo",
+                "p1": "Laging magbigay ng tama at tapat na impormasyon",
+                "p2": "Ang maling ulat ay sayang oras at resources",
+                "p3": "Maaaring maantala ang tulong sa mga estudyante na talagang kailangan ito",
+                "p4": "Ang maling impormasyon ay maaaring magdulot ng maling solusyon"
+            },
+            "r6": {
+                "title": "Igalang ang Pribasiya",
+                "p1": "Huwag magbahagi ng personal na impormasyon tungkol sa iba nang walang pahintulot",
+                "p2": "Iwasan ang pag-post ng buong pangalan, numero ng telepono, o address ng ibang estudyante o staff",
+                "p3": "Kung magbabahagi ng screenshot, i-blur ang pangalan at mukha ng mga hindi kasali",
+                "p4": "Protektahan ang pribasiya ng lahat ng nabanggit sa iyong ulat"
+            },
+            "r7": {
+                "title": "Maging Matiyaga",
+                "p1": "Magbigay ng oras para sa imbestigasyon at tugon",
+                "p2": "Iba't ibang isyu ay nangangailangan ng ibang oras upang maresolba",
+                "p3": "Ang komplikadong problema ay maaaring mangailangan ng maraming departamento at mas mahabang imbestigasyon",
+                "p4": "Maaari mong tingnan ang katayuan ng iyong ulat at magdagdag ng update"
+            },
+            "r8": {
+                "title": "Manatiling Aktibo",
+                "p1": "Sagutin agad ang follow-up na tanong mula sa mga administrador",
+                "p2": "Balikan para sa mga update sa iyong ulat",
+                "p3": "Kung nakatanggap ka ng solusyon, kumpirmahin kung ito ay gumana",
+                "p4": "Ang hindi tumutugon na reporter ay maaaring isara ang kaso"
+            },
+            "r9": {
+                "title": "HUWAG HINDI IBIGAY ang Sensitibong Personal na Impormasyon",
+                "p1": {
+                    "pr": "❌ HUWAG isama:",
+                    "p1": "Mga password – para sa email, school accounts, social media, o anumang sistema",
+                    "p2": "Numero ng credit/debit card – o anumang impormasyon ng financial account",
+                    "p3": "Numero ng Social Security – o numero ng government ID",
+                    "p4": "Detalye ng bank account – routing numbers, account numbers",
+                    "p5": "Address ng tahanan – maliban kung lubos na kinakailangan para sa ulat",
+                    "p6": "Personal identification numbers (PINs) – para sa anumang bagay"
+                },
+                "p2": {
+                    "pr": "✅ Ano ang dapat gawin:",
+                    "p1": "Hindi kailanman hihingin ng staff ng paaralan ang iyong password. Kung may humingi, i-report agad",
+                    "p2": "Kung relevant ang payment info (hal., pag-uulat ng billing issue), sabihin na lang 'Mali ang singil' nang hindi isinasama ang numero ng card",
+                    "p3": "Para sa verification ng identidad, gagamit ang administrador ng ibang opisyal na channel ng paaralan, hindi hihingi ng sensitibong info sa ulat",
+                    "p4": "Kung hindi ka sigurado kung ligtas ibahagi ang info, iwanan ito – maaaring hingin ng staff ang kailangan nila sa ibang secure na channel"
+                }
+            },
+            "r10": {
+                "title": "Ipinagbabawal na Nilalaman",
+                "p1": "Poot na Pagsasalita - mapanghusgang wika laban sa lahi, relihiyon, kasarian, sexual orientation, kapansanan, o iba pang protektadong katangian",
+                "p2": "Harassment o bullying - paulit-ulit, mapanirang, o nakakatakot na pag-uugali laban sa indibidwal o grupo",
+                "p3": "Banta o karahasan - anumang wika na nagpapahiwatig ng pinsala sa tao o ari-arian",
+                "p4": "Ilegal na gawain - nilalaman na nagpo-promote o naglalarawan ng ilegal na kilos",
+                "p5": "Explicit o adult na nilalaman - materyal na sekswal o marahas",
+                "p6": "Paglabag sa copyright - pagbahagi ng copyrighted material nang walang permiso",
+                "p7": "Spam - paulit-ulit na post, ads, o promotional na nilalaman",
+                "p8": "Maling impormasyon - sinasadyang mapanlinlang o peke"
+            },
+            "r11": {
+                "title": "Mga Konsikwensiya ng Paglabag",
+                "subtitle": "Ang mga ulat na lumalabag sa patnubay na ito ay maaaring:",
+                "p1": "Maitanda para sa administratibong review",
+                "p2": "Ma-edit o tuluyang tanggalin",
+                "p3": "Magresulta sa pansamantala o permanenteng limitasyon sa account",
+                "p4": "Mai-escalate sa administrasyon ng paaralan o tamang awtoridad",
+                "p5": "Makaapekto sa kakayahan mong magsumite ng mga ulat sa hinaharap"
+            },
+            "r12": {
+                "title": "Ano ang Nagpapabuti sa Ulat?",
+                "p1s": "Magandang Halimbawa:",
+                "p1": "Ang Wi-Fi sa ikatlong palapag na pag-aaral sa library (malapit sa mga bintana) ay nagdi-disconnect tuwing 10-15 minuto mula Lunes. Sinubukan ko itong i-reconnect sa aking laptop at telepono, at patuloy pa rin ang problema kahit sa hindi peak hours. Ito ay nagpapahirap sa akin na dumalo sa Zoom class.",
+                "p2s": "Mahinang Halimbawa:",
+                "p2": "Sira ang Wi-Fi. Paki-ayos na lang."
+            },
+            "r13": {
+                "title": "Bakit Mahalaga ang Mga Patnubay na Ito",
+                "p1s": "Para sa iyo",
+                "p1": ": Ang malinaw, magalang na ulat ay nagreresulta sa mas mabilis at tumpak na tugon",
+                "p2s": "Para sa staff",
+                "p2": ": Ang kumpletong impormasyon ay tumutulong sa kanila na lutasin ang problema nang epektibo",
+                "p3s": "Para sa komunidad",
+                "p3": ": Lahat ay karapat-dapat sa ligtas, magalang na plataporma para magpahayag ng alalahanin",
+                "p4s": "Para sa paaralan",
+                "p4": ": Nakakatulong mag-prioritize ng resources kung saan ito pinakamahalaga",
+                "gotit": "Nauunawaan ko!"
+            },
+            "gotit": "Nauunawaan ko!"
+        },
+        "save": "I-save sa Drafts",
+        "post": "I-post",
+        "warning": "Ang mga uploaded na file ay hanggang 10MB lamang kabuuan. Ang mga uri ng file ay dapat PNG, JPG, PDF, o TXT lamang. Tiyaking sumusunod ang iyong pagsusumite sa patnubay ng iyong organisasyon.",
+        "warning_link": "Tingnan ang patnubay sa pagsusumite",
+        "announcement_warning": "Tandaan na lahat sa SpeakUp ay makakakita ng mga anunsyo na iyong ipo-post.",
+        "drafts_header": "Mga Draft",
+        "drafts_warning": "Ang mga draft ay naka-imbak locally. Ang pag-clear ng cookies ay magtatanggal ng lahat ng iyong draft.",
+        "profanity_title": "Maaaring gusto mong i-edit ang iyong pagsusumite.",
+        "profanity_body": "Ang aming misyon sa SpeakUp ay bigyan ang lahat ng kapangyarihan upang palakasin ang kanilang boses—ngunit kasabay ng malaking kapangyarihan ay malaking responsibilidad, kaya hinihikayat naming magsalita nang responsable.",
+        "profanity_post": "I-post Pa Rin",
+        "edit": "I-edit ang Pagsusumite",
+        "select_department_error": "Pumili muna ng departamento!",
+        "subject_error": "Maglagay muna ng paksa!!",
+        "message_error": "Maglagay muna ng mensahe!",
+        "checking": "Sandali...",
+        "posting": "Nagsasalita...",
+        "submit_error": "May nangyaring error sa pagsusumite ng iyong ulat. Subukang muli mamaya.",
+        "profanity_check_error": "May error sa pag-scan ng wika."
+    },
+    "notifications": {
+        "header": "Notipikasyon | SpeakUp",
+        "title": "Notipikasyon",
+        "empty": {
+            "title": "Wala pang notipikasyon",
+            "subtitle": "Makatatanggap ka ng notipikasyon kapag nag-reply ang admin o nagbago ang katayuan ng iyong ulat."
+        }
+    },
+    "settings": {
+        "header": "Mga Setting | SpeakUp",
+        "title": "Mga Setting",
+        "section": {
+            "account": "Account",
+            "preferences": "Mga Preference",
+            "session": "Sesyon"
+        },
+        "email": {
+            "title": "Email",
+            "subtitle": "Ang account na ito ay naka-link sa iyong Google account. Hindi mo maaaring baguhin ang iyong email."
+        },
+        "password": {
+            "title": "Password",
+            "subtitle": "Ang account na ito ay naka-link sa iyong Google account. Maaari mong baguhin ang password sa pamamagitan ng Google Account settings."
+        },
+        "theme": {
+            "title": "Tema",
+            "subtitle": {
+                "light": "Light",
+                "dark": "Dark"
+            }
+        },
+        "language": {
+            "title": "Wika",
+            "note": "* Ang mga wika bukod sa Ingles ay machine translated at hindi pa 100% tapos."
+        },
+        "notifications": {
+            "title": "Notipikasyon",
+            "by_app": "I-notify ako sa SpeakUp",
+            "by_mail": "I-notify ako sa email"
+        },
+        "signout": {
+            "title": "Mag-log out",
+            "modal": {
+                "title": "Mag-log out",
+                "subtitle": "Sigurado ka bang gusto mong mag-log out? Maaari kang mag-login muli anumang oras.",
+                "logout": "Mag-log out",
+                "cancel": "Kanselahin"
+            }
+        },
+        "delete_account": {
+            "title": "Tanggalin ang Account",
+            "subtitle": "Ang pagtanggal ng iyong account ay magtatanggal ng lahat ng data nito sa SpeakUp. Hindi na ito maibabalik."
+        }
+    },
+    "splash": {
+        "dyk": "Alam mo ba?",
+        "source": "Ang mga fun facts ay galing sa Science Focus.",
+        "load_info": "Mabagal mag-load? Subukang i-disable ang iyong adblocker."
+    },
+    "submission": {
+        "status": {
+            "status": "Katayuan",
+            "submitted": "Isinumite",
+            "in_progress": "Nagsusulong",
+            "resolved": "Nasolusyonan",
+            "rejected": "Tinanggihan",
+            "Escalated": "Na-escalate",
+            "under_review": "Nasa Review",
+            "all": "Lahat ng Katayuan"
+        }
+    }
+}

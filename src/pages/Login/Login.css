@@ -1,0 +1,49 @@
+.loginPage {
+    display: flex;
+    flex-direction: column; /* Changed from row to column */
+    width: 100vw;
+    height: 100vh;
+    align-items: center; /* Changed from align-content */
+    justify-content: center;
+
+}
+
+.loginButton {
+    padding: 16px 32px;
+    font-size: 20px;
+    font-weight: bold;
+    width: 400px !important;
+    min-width: none;
+    max-width: none;
+    transition: ease-in-out 0.2s;
+}
+
+@media (max-width: 440px) {
+    .loginButton {
+        width: 360px !important;
+    }
+}
+
+.loginButton svg {
+    bottom: 1rem !important;
+}
+
+.loginButton.rl {
+    display: flex !important;
+    flex-direction: row-reverse !important;
+    direction: rtl;
+}
+
+.login-form-cont {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    left: 0;
+    height: 90vh;
+    gap: 10px;
+}
+
+.page-cont.login {
+    height: 100% !important;
+}

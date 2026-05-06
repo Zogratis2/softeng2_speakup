@@ -1,0 +1,101 @@
+/* Department Admin styles */
+.admin-dept-overview {
+    background-color: var(--bg-secondary, #1e1e1e);
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid var(--text-secondary, #44444444);
+}
+
+.admin-dept-overview h3 {
+    margin: 0 0 16px;
+}
+
+.admin-dept-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 12px;
+}
+
+.admin-dept-card {
+    background-color: var(--bg-primary);
+    border-radius: 10px;
+    padding: 12px;
+    border: 1px solid var(--text-secondary, #44444444);
+}
+
+.admin-dept-card-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.admin-dept-card-header p {
+    margin: 0;
+    font-weight: bold;
+    font-size: 0.85rem;
+}
+
+.admin-dept-empty {
+    margin: 0;
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+
+.admin-dept-assigned {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    font-size: 0.8rem;
+    background-color: var(--bg-secondary, #1e1e1e);
+    padding: 4px 8px;
+    border-radius: 6px;
+    margin-bottom: 4px;
+}
+
+.admin-dept-remove-btn {
+    background: none;
+    border: none;
+    color: #ff4444;
+    cursor: pointer;
+    font-size: 0.75rem;
+    padding: 0;
+}
+
+.admin-dept-badge {
+    background-color: var(--home-highlight, #3a3aff22);
+    color: var(--text-primary);
+    padding: 3px 8px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    white-space: nowrap;
+}
+
+/* Modal */
+.admin-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 99999;
+}
+
+.admin-modal {
+    background-color: var(--bg-primary);
+    border-radius: 16px;
+    padding: 28px;
+    width: 400px;
+    max-width: 90vw;
+    border: 1px solid var(--text-secondary, #444);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.admin-modal h2 {
+    margin: 0 0 8px;
+}

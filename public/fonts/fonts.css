@@ -1,0 +1,10 @@
+/* fonts.css - CORRECTED */
+@font-face {
+    font-family: 'TikTok Sans';
+    src: url('/fonts/TikTokSans.ttf') format('truetype');
+    /* Use 'truetype' not 'ttf' */
+    font-weight: normal;
+    /* For standard TTF, use specific weights */
+    font-style: normal;
+    font-display: swap;
+}

@@ -1,0 +1,245 @@
+.textinput-wrapper {
+    background-color: var(--card);
+    color: var(--text-primary);
+    padding: 8px 12px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    height: fit-content;
+    transition: 0.2s ease-in-out;
+    height: fit-content;
+}
+
+.textinput-wrapper.focused {
+    box-shadow: 0 0 4px 1px var(--button-primary-fill);
+    transition: 0.2s ease-in-out;
+}
+
+.textinput-wrapper input, .textinput-wrapper textarea {
+    background-color: var(--card);
+    color: var(--text-primary);
+    border: none;
+    width: 100%;
+    font-size: 16px;
+    flex: 1;
+}
+
+.textinput-wrapper textarea {
+    min-height: 100px;
+    height: fit-content;
+    flex: 1;
+    font-family: "TikTok Sans", sans-serif;
+}
+
+.textinput-wrapper input:focus, .textinput-wrapper textarea:focus {
+    outline: none !important;
+}
+
+.textinput-charcount {
+    font-weight: 500;
+    color: var(--text-secondary);
+    width: fit-content;
+    text-align: right;
+    display: flex;
+    justify-self: end;
+    align-self: flex-end;
+}
+
+.textinput-charcount.low {
+    color: var(--error) !important;
+}
+
+/* Add to your existing TextInput.css */
+
+.markdown-container {
+    display: flex;
+    flex-direction: column;
+    height: max-content;
+    min-height: 5rem;
+    width: 100%;
+    gap: 8px;
+}
+
+.markdown-toolbar {
+    display: flex;
+    gap: 4px;
+    border-bottom: 1px solid var(--border-color, #ddd);
+    padding-bottom: 4px;
+}
+
+.markdown-toggle {
+    background: none;
+    border: none;
+    padding: 4px 12px;
+    cursor: pointer;
+    color: var(--text-secondary);
+    border-radius: 4px;
+    font-size: 14px;
+    font-family: "TikTok Sans", sans-serif;
+}
+
+.markdown-toggle.active {
+    background-color: var(--button-primary-fill);
+    color: var(--button-primary-text);
+}
+
+.formatting-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    padding: 0px 8px 8px 8px;
+    background-color: var(--card);
+    margin-bottom: 4px;
+    align-items: center;
+    border-bottom: 1px solid var(--text-secondary);
+}
+
+.format-btn {
+    background: none;
+    border: none;
+    padding: 6px 10px;
+    cursor: pointer;
+    color: var(--text-primary);
+    border-radius: 4px;
+    font-size: 14px;
+    transition: background-color 0.2s;
+    min-width: 36px;
+    text-align: center;
+    font-family: "TikTok Sans", sans-serif;
+}
+
+.format-btn:hover {
+    background-color: var(--bg-hover, #e0e0e0);
+}
+
+.format-btn:active {
+    background-color: var(--button-primary-fill);
+    color: white;
+}
+
+.divider {
+    color: var(--text-secondary);
+    margin: 0 4px;
+    opacity: 0.5;
+}
+
+.markdown-preview {
+    min-height: 100px;
+    padding: 12px;
+    background-color: var(--bg-secondary, #f5f5f5);
+    border-radius: 8px;
+    overflow-y: auto;
+    font-family: "TikTok Sans", sans-serif;
+    color: var(--text-primary);
+}
+
+/* Markdown preview styling */
+.markdown-preview h1,
+.markdown-preview h2,
+.markdown-preview h3 {
+    margin-top: 0;
+    margin-bottom: 8px;
+    color: var(--text-primary);
+}
+
+.markdown-preview p {
+    margin: 4px 0;
+}
+
+.markdown-preview code {
+    background-color: var(--bg-code, #e0e0e0);
+    padding: 2px 4px;
+    border-radius: 4px;
+    font-family: monospace;
+    color: var(--text-primary);
+}
+
+.markdown-preview pre {
+    background-color: var(--bg-code, #e0e0e0);
+    padding: 8px;
+    border-radius: 4px;
+    overflow-x: auto;
+}
+
+.markdown-preview pre code {
+    background-color: transparent;
+    padding: 0;
+}
+
+.markdown-preview ul,
+.markdown-preview ol {
+    margin: 4px 0;
+    padding-left: 20px;
+}
+
+.markdown-preview blockquote {
+    margin: 4px 0;
+    padding-left: 10px;
+    border-left: 3px solid var(--button-primary-fill);
+    color: var(--text-secondary);
+}
+
+.markdown-preview a {
+    color: var(--button-primary-fill);
+    text-decoration: none;
+}
+
+.markdown-preview a:hover {
+    text-decoration: underline;
+}
+
+.markdown-preview img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+.url-modal-main-cont {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 500px;
+    max-width: 100%;
+}
+
+.textinput-long-cont {
+    resize: none;
+    field-sizing: content;
+    padding: 0;
+}
+
+.textinput-icon-cont {
+    display: flex;
+    align-items: center;
+    /* Center vertically */
+    justify-content: center;
+    /* Center horizontally */
+    height: auto;
+    /* Let it size naturally */
+    width: auto;
+    min-width: 24px;
+    /* Minimum width to prevent squeezing */
+    line-height: 1;
+    /* Reset line-height */
+}
+
+.textinput-icon-cont svg,
+.textinput-icon-cont p,
+.textinput-icon-cont span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    font-size: 20px;
+    /* Consistent icon size */
+    line-height: 1;
+    user-select: none;
+}
+
+@media (max-width: 440px) {
+    .textinput-wrapper input,
+    .textinput-wrapper textarea {
+        padding: 4px;
+    }
+}

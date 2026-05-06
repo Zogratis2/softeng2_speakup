@@ -1,0 +1,113 @@
+.setting-card {
+    background-color: var(--card);
+    color: var(--text-primary);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    border-radius: 10px;
+    padding: 10px 20px 10px 20px;
+    box-sizing: border-box;
+    cursor: pointer;
+    transition: ease-in-out 0.2s;
+}
+
+.setting-card:hover {
+    background-color: var(--card-hover);
+    box-shadow: 0 0 4px 2px var(--shadow);
+    transition: ease-in-out 0.2s;
+}
+
+.setting-card.active {
+    background-color: var(--button-primary-fill);
+    color: var(--button-primary-text);
+}
+
+@media (hover: none) {
+    .setting-card:hover {
+        box-shadow: none;
+    }
+}
+
+.setting-card.disabled, .setting-card.disabled:hover {
+    background-color: var(--card);
+    user-select: none;
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+.setting-card-icon {
+    padding: 0 20px 0 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.setting-card-icon.rtl {
+    padding: 0 0 0 20px;
+}
+
+.setting-card-icon * {
+    margin: 0;
+    font-size: 67px;
+}
+
+.setting-card-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 4px;
+    height: fit-content;
+    /* 1. Crucial for Flexbox: prevents the container from pushing outward */
+    min-width: 0;
+    flex: 1;
+}
+
+.setting-card-info * {
+    margin: 0;
+    width: 100%;
+    /* 2. Enable hyphenation */
+    hyphens: auto;
+    /* 3. Ensure long words/emails break if they hit the edge */
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+}
+
+.setting-card-user-pfp {
+    width: 67px;
+    height: auto;
+    aspect-ratio: 1;
+    border-radius: 40px;
+}
+
+.setting-card.critical {
+    background-color: var(--error);
+    color: var(--error-text);
+}
+
+@media (max-width: 440px) {
+    .setting-card {
+        padding: 10px;
+    }
+
+    .setting-card-title {
+        font-size: 18px;
+    }
+
+    .setting-card-subtitle {
+        font-size: 12px;
+    }
+
+    .setting-card-icon {
+        padding: 0 10px 0 5px;
+    }
+
+    .setting-card-icon * {
+        font-size: 48px;
+    }
+
+    .setting-card-user-pfp {
+        width: 48px;
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "1": {
+        "author_uid": "[email 1]",
+        "to": "IT Department",
+        "status": "in_progress",
+        "subject": "Unstable Wi-Fi in Library",
+        "icon": "🛜",
+        "visible_to": [
+            "[email 1]"
+        ],
+        "messages": {
+            "1": {
+                "from": "[email 1]",
+                "time": "1748883660",
+                "icon": null,
+                "message": "The Wi-Fi in the library keeps disconnecting every few minutes, which makes it extremely difficult for me to attend Zoom classes or download lecture materials without constant interruptions. Since I rely heavily on the library as a place to study and complete academic work, this issue has significantly affected my productivity and ability to stay focused. A stable internet connection is essential for participating in online discussions, accessing course platforms, and submitting assignments on time, yet the repeated disconnections make these tasks frustrating and unreliable.\n\nThis problem has been occurring consistently since last week and does not seem to improve even during less crowded hours, which suggests that it is not simply caused by high usage. Because of this, I often have to pause my work, reconnect multiple times, or move to other locations on campus in hopes of finding a stronger connection. In some cases, I am forced to use my personal mobile data just to keep up with my classes, which is not always affordable or practical.\n\nOverall, the ongoing Wi-Fi issues in the library create unnecessary obstacles to my learning experience and add stress to already demanding academic responsibilities. Resolving this problem would greatly improve my ability to study efficiently, participate fully in online classes, and make proper use of the library as a reliable academic space.",
+                "reactions": {}
+            },
+            "2": {
+                "from": "SpeakUp System",
+                "time": "1748937576",
+                "icon": "🔵",
+                "message": "Just a heads up — someone from the team has started reviewing your submission 💬 feel free to check back here for updates!"
+            }
+        }
+    }
+}

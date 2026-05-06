@@ -1,0 +1,124 @@
+/* ============================================
+   RESET & BASE STYLES
+   ============================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: "TikTok Sans", sans-serif !important;
+}
+
+body {
+  color: var(--text-primary);
+  background-color: var(--bg-primary);
+  overflow: hidden;
+}
+
+a {
+  color: var(--button-primary-fill);
+  text-decoration: none;
+}
+
+/* ============================================
+   MAIN APP LAYOUT
+   ============================================ */
+
+/* Main container that holds sidebar and content */
+.main-app-wrapper {
+  display: flex;
+  flex-direction: row;
+  height: 100vh;
+  /* Use vh for consistent height */
+  width: 100%;
+  overflow: hidden;
+  background-color: var(--bg-primary);
+}
+
+/* Main content area - THIS HANDLES SCROLLING */
+.main-app-cont {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  height: 100vh;
+  /* Use vh instead of % */
+  min-height: 0;
+  /* Critical for flex scrolling */
+  background-color: var(--bg-primary);
+  transition: all 0.3s ease;
+}
+
+/* Margin adjustments for expanded/collapsed sidebar */
+.main-app-cont.expand {
+  margin-left: 250px;
+}
+
+.main-app-cont.collapse {
+  margin-left: 90px;
+}
+
+/* RTL support */
+.main-app-cont.rtl.expand {
+  margin-left: 0;
+  margin-right: 230px;
+}
+
+.main-app-cont.rtl.collapse {
+  margin-left: 0;
+  margin-right: 90px;
+}
+
+/* ============================================
+   PAGE CONTENT
+   ============================================ */
+
+.page-cont {
+  max-width: 100% !important;
+  min-height: fit-content !important;
+  /* Allow content to determine height */
+  padding: 20px 20px 20px 20px;
+  margin-bottom: 80px !important;
+  display: flex;
+  flex-direction: column;
+  margin: 0 auto;
+}
+
+.bottom-padding {
+  display: none;
+}
+
+/* ============================================
+   MOBILE RESPONSIVE
+   ============================================ */
+
+@media (max-width: 1024px) {
+  .bottom-padding {
+    display: block;
+    min-height: 40px;
+  }
+
+  .main-app-wrapper {
+    height: 100%;
+    /* Use percentage on mobile */
+  }
+
+  .main-app-cont {
+    margin: 0 !important;
+    /* Use percentage on mobile */
+    min-height: 0;
+  }
+
+  .page-cont {
+    padding: 16px 16px 80px 16px;
+  }
+}

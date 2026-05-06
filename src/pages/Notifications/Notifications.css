@@ -1,0 +1,138 @@
+.notifications-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: var(--bg-primary);
+  min-height: 100vh;
+}
+
+.notifications-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--text-secondary);
+  padding-bottom: 15px;
+  margin-bottom: 20px;
+}
+
+.notifications-header h1 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.notifications-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.notification-card {
+  display: flex;
+  align-items: flex-start;
+  background-color: var(--bg-secondary);
+  padding: 16px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  position: relative;
+  border: 1px solid transparent;
+}
+
+.notification-card:hover {
+  background-color: var(--bg-primary);
+  border-color: var(--text-secondary);
+}
+
+.notif-avatar-container {
+  margin-right: 15px;
+  padding-top: 4px;
+  position: relative;
+}
+
+.notif-avatar-blue {
+  width: 40px;
+  height: 40px;
+  background-color: #74b9ff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.notif-content {
+  flex: 1;
+  padding-right: 20px;
+}
+
+.notif-title {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin: 0 0 4px 0;
+  line-height: 1.2;
+}
+
+.notif-message {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin: 0 0 10px 0;
+  line-height: 1.4;
+}
+
+.notif-meta {
+  font-size: 12px;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.notif-arrow {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  color: var(--text-secondary);
+}
+
+@media (min-width: 1024px) {
+  .notifications-container {
+    margin-top: 40px;
+    border: 1px solid var(--text-secondary);
+    border-radius: 12px;
+    box-shadow: 0 4px 12px var(--shadow);
+  }
+}
+
+.notif-mark-all-btn {
+  background: none;
+  border: 1px solid var(--text-secondary);
+  color: var(--text-secondary);
+  padding: 6px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: all 0.2s;
+}
+
+.notif-mark-all-btn:hover {
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+}
+
+.notification-card.unread {
+  background-color: var(--bg-secondary);
+  border-left: 3px solid var(--button-fill-primary);
+}
+
+.notification-card.unread .notif-title {
+  color: var(--text-primary);
+}
+
+.notif-unread-dot {
+  width: 10px;
+  height: 10px;
+  background-color: var(--error);
+  border-radius: 50%;
+  position: absolute;
+  top: 0;
+  right: 0;
+}

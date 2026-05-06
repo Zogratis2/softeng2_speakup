@@ -1,0 +1,89 @@
+.error-boundary-container {
+    display: block;
+    /* Change from flex to block */
+    background: #0078D7;
+    color: #FFFFFF;
+    padding-left: 10vw;
+    padding-right: 10vw;
+    padding-top: 10vh;
+    padding-bottom: 10vh;
+    height: 100vh;
+    /* Fixed viewport height */
+    overflow-y: auto;
+    /* Scroll on container */
+    box-sizing: border-box;
+}
+
+.error-boundary-content {
+    width: 100%;
+    /* Remove overflow from here */
+}
+
+.error-boundary-content h1 {
+    color: #ffffff;
+    font-size: 10rem;
+    font-weight: 300;
+    margin: 0;
+}
+
+.error-boundary-primary-button,
+.error-boundary-primary-button:hover {
+    background-color: #ffffff !important;
+    color: #0078D7 !important;
+    box-shadow: none !important;
+}
+
+.error-boundary-secondary-button,
+.error-boundary-secondary-button:hover {
+    background-color: #0078D7 !important;
+    color: #ffffff !important;
+    box-shadow: none !important;
+}
+
+.error-boundary-content p {
+    font-size: 2rem;
+}
+
+.error-details {
+    margin: 24px 0;
+    padding: 16px;
+    border-radius: 8px;
+    overflow-x: auto;
+}
+
+.error-details h3 {
+    margin: 0 0 8px 0;
+    font-size: 14px;
+    color: #fff;
+}
+
+.error-message,
+.error-stack {
+    margin: 0 0 16px 0;
+    padding: 12px;
+    color: #fff;
+    border-radius: 6px;
+    font-family: monospace;
+    font-size: 12px;
+    overflow-x: auto;
+    white-space: pre-wrap;
+    word-break: break-all;
+    border-width: 2px;
+    border-color: #fff;
+}
+
+.error-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.countdown-timer {
+    font-size: 1.5rem !important;
+}
+
+@media (max-width: 440px) {
+    .error-boundary-container{
+        padding: 20px !important;
+    }
+}

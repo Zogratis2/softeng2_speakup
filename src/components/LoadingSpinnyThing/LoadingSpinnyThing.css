@@ -1,0 +1,33 @@
+.splashLogo {
+    transition: transform 0.3s ease;
+}
+
+/* Spinning animation */
+.splashLogo.spinning {
+    animation: spin 1.5s linear infinite;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* If you want a smoother, continuous spin */
+.splashLogo.spinning-smooth {
+    animation: spin-smooth 2s linear infinite;
+}
+
+@keyframes spin-smooth {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}

@@ -1,0 +1,108 @@
+.main-submission-card-cont {
+    background-color: var(--card);
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    min-width: none;
+    align-content: center !important;
+    transition: ease-in-out 0.2s;
+}
+
+.main-submission-card-cont:hover {
+    background-color: var(--card-hover);
+    box-shadow: 0 0 4px 2px var(--shadow);
+    transition: ease-in-out 0.2s;
+}
+
+.main-submission-card-icon-cont h1 {
+    margin: 0;
+    font-size: 56px;
+    user-select: none;
+    aspect-ratio: 1;
+}
+
+.main-submission-card-info-cont {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.main-submission-card-info-cont h2 {
+    margin: 0;
+}
+
+.main-submission-card-info-cont p {
+    margin: 0;
+}
+
+.main-submission-card-cont.disabled {
+    opacity: .5;
+    pointer-events: none;
+    cursor: not-allowed;
+}
+
+.main-submission-card-emoji {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-submission-card-emoji h1 {
+    font-size: 4rem !important;
+    user-select: none !important;
+    margin: 0 !important;
+}
+
+.main-submission-card-status {
+    font-size: 14px;
+}
+
+/* Status Badge Base */
+.main-sibmission-status-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 10px;
+    border-radius: 999px;
+    width: fit-content;
+    margin-top: 4px;
+}
+
+.main-sibmission-status-badge p {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Per-status colors */
+.main-sibmission-status-badge.submitted {
+    background-color: rgba(139, 90, 60, 0.2);
+    color: #c8956c;
+}
+
+.main-sibmission-status-badge.in_progress {
+    background-color: rgba(59, 130, 246, 0.2);
+    color: #60a5fa;
+}
+
+.main-sibmission-status-badge.resolved {
+    background-color: rgba(34, 197, 94, 0.2);
+    color: #4ade80;
+}
+
+.main-sibmission-status-badge.rejected {
+    background-color: rgba(239, 68, 68, 0.2);
+    color: #f87171;
+}
+
+.main-sibmission-status-badge.escalatd {
+    background-color: rgba(168, 85, 247, 0.2);
+    color: #c084fc;
+}
+
+.main-sibmission-status-badge.under_review {
+    background-color: rgba(249, 115, 22, 0.2);
+    color: #fb923c;
+}

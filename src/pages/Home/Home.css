@@ -1,0 +1,91 @@
+.empty-latest-submission-cont {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.empty-latest-submission-cont h2 {
+    margin-bottom: 0;
+}
+
+.latest-submission h1 {
+    margin-top: 10px;
+}
+
+.my-latest-submission {
+    min-width: 100%;
+}
+
+.recent-submissions-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 16px; /* Increased from 10px to match Reports spacing */
+}
+
+.view-all-submission-bttn-cont {
+    width: 100%; /* Adjusted so it fills the grid column */
+}
+
+.empty-latest-submission-bttn-cont {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+}
+
+.home-install-modal {
+    width: 500px;
+    height: 500px;
+}
+
+.home-install-step-cont {
+    display: flex;
+    flex-direction: row;
+    gap: 4px;
+    align-items: center;
+}
+
+.home-install-step-icon-cont {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 30px;
+}
+
+.home-install-modal-system {
+    display: flex;
+    flex-direction: column;
+    padding: 10px 0 10px 0;
+    gap: 10px;
+}
+
+.home-install-system {
+    display: flex;
+    flex-direction: row;
+    gap: 4px;
+    padding: 10px 0 10px 0;
+    background-color: var(--bg-primary);
+    position: sticky;
+    top: 0;
+}
+
+@media (max-width: 1024px) {
+    .recent-submissions-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr); /* Allows the browser to handle the exact gap width naturally */
+        gap: 16px; /* Matches the desktop spacing */
+    }
+}
+
+@media (max-width: 540px) {
+    .recent-submissions-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 16px; /* Matches the desktop spacing */
+    }
+
+    .home-install-modal {
+        width: 100% !important;
+        height: 60vh !important;
+    }
+}

@@ -1,0 +1,46 @@
+/* Mobile Page Header - Hidden by default, only appears on mobile */
+.mobile-page-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    background-color: var(--bg-primary);
+    padding: 12px 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transform: translateY(-100%);
+    /* Hidden by default */
+    transition: transform 0.3s ease-in-out;
+    pointer-events: none;
+
+    /* Hide on desktop by default */
+    display: none;
+}
+
+/* Only show on mobile devices */
+@media (max-width: 1024px) {
+    .mobile-page-header {
+        display: block;
+    }
+
+    .mobile-page-header.visible {
+        transform: translateY(0);
+        /* Slide down when visible */
+        pointer-events: auto;
+    }
+}
+
+.mobile-page-header h3 {
+    margin: 0;
+    font-size: 1.25rem;
+    text-align: center;
+}
+
+/* Add padding to content on mobile when header is visible */
+@media (max-width: 1024px) {
+
+    .mobile-page-header.visible+.page-cont,
+    .mobile-page-header.visible~div .page-cont {
+        padding-top: 60px;
+    }
+}

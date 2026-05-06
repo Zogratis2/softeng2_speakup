@@ -1,0 +1,170 @@
+:root {
+    /* light mode */
+    --bg-primary-light: #EEEEEE;
+    --bg-primary-dark: #222222;
+
+    --bg-secondary-light: #DDDDDD;
+    --bg-secondary-dark: #333333;
+
+    --bg-tertiary-light: #CCCCCC;
+    --bg-tertiary-dark: #444444;
+
+    --text-primary-light: #222222;
+    --text-primary-dark: #eeeeee;
+    --text-secondary-light: #4d4d4d;
+    --text-secondary-dark: #AAAAAA;
+    --text-invert-dark: #222222;
+    --text-invert-light: #eeeeee;
+
+    --shadow-light: rgba(0, 0, 0, 0.25);
+    --shadow-dark: rgba(255, 255, 255, 0.5);
+
+    --sticky-bars-light: #f2f2f2;
+    --sticky-bars-dark: #171717;
+
+    --card-light: #dcdcdc;
+    --card-hover-light: #cccccc;
+    --card-dark: #333333;
+    --card-hover-dark: #555555;
+    --input-light: #ececec;
+    --input-dark: #FFFFFF;
+    
+    --button-primary-fill-light: #3071B3;
+    --button-primary-fill-dark: #9eceff;
+    --button-primary-text-light: #ffffff;
+    --button-primary-text-dark: #4d4d4d;
+
+    --button-secondary-fill-light: #dddddd;
+    --button-secondary-fill-dark: #333333;
+    --button-secondary-fill-hover-light: #C3C3C3;
+    --button-secondary-fill-hover-dark: #444444;
+    --button-secondary-text-light: #4d4d4d;
+    --button-secondary-text-dark: #FFFFFF;
+
+    --filter-button-fill-light: #ececec;
+    --filter-button-fill-dark: #FFFFFF;
+    --filter-button-outline-light: #4d4d4d;
+    --filter-button-outline-dark: #FFFFFF;
+    --filter-button-text-light: #4d4d4d;
+    --filter-button-text-dark: #FFFFFF;
+
+    --error-light: #EB4335;
+    --error-text-light: #eeeeee;
+    --error-dark: #f2948d;
+    --error-text-dark: #222222;
+
+    --filter-bar-shadow-light: #ffffff;
+    --filter-bar-shadow-dark: #000000;
+
+    --home-highlight-light: #BEEBA2;
+    --home-highlight-dark: #ececec;
+    --trend-highlight-light: #FCDBB0;
+    --trend-highlight-dark: #ececec;
+    --post-highlight-light: #D1D7DD;
+    --post-highlight-dark: #ececec;
+    --notif-highlight-light: #FCDDD4;
+    --notif-highlight-dark: #ececec;
+    --settings-highlight-light: #DADCDE;
+    --settings-highlight-dark: #ececec;
+
+    --navbar-highlight-light: #9eceff;
+    --navbar-highlight-dark: #275C91;
+    --navbar-highlight-hover-light: #46A2FF;
+    --navbar-highlight-hover-dark: #3071B3;
+
+    --post-icon-light: #31373D;
+    --post-icon-dark: #ffffff;
+
+
+    --bg-primary: var(--bg-primary-light);
+    --bg-secondary: var(--bg-secondary-light);
+    --bg-tertiary: var(--bg-tertiary-light);
+
+    --text-primary: var(--text-primary-light);
+    --text-secondary: var(--text-secondary-light);
+    --text-invert: var(--text-invert-light);
+
+    --shadow: var(--shadow-light);
+
+    --sticky-bars: var(--sticky-bars-light);
+    --card: var(--card-light);
+    --card-hover: var(--card-hover-light);
+    --input: var(--input-light);
+
+    --button-primary-fill: var(--button-primary-fill-light);
+    --button-primary-fill-hover: var(--button-primary-fill-hover-light);
+    --button-primary-text: var(--button-primary-text-light);
+
+    --button-primary-fill-invert: var(--button-primary-fill-dark);
+
+    --button-secondary-fill: var(--button-secondary-fill-light);
+    --button-secondary-fill-hover: var(--button-secondary-fill-hover-light);
+    --button-secondary-text: var(--button-secondary-text-light);
+
+    --filter-button-fill: var(--filter-button-fill-light);
+    --filter-button-outline: var(--filter-button-outline-light);
+    --filter-button-text: var(--filter-button-text-light);
+
+    --filter-bar-shadow: var(--filter-bar-shadow-light);
+
+    --error: var(--error-light);
+    --error-text: var(--error-text-light);
+    
+    --navbar-highlight: var(--navbar-highlight-light);
+    --navbar-highlight-hover: var(--navbar-highlight-hover-light);
+
+    --home-highlight: var(--home-highlight-light);
+    --trend-highlight: var(--trend-highlight-light);
+    --post-highlight: var(--post-highlight-light);
+    --notif-highlight: var(--notif-highlight-light);
+    --settings-highlight: var(--settings-highlight-light);
+
+    --post-icon: var(--post-icon-light);
+}
+
+[data-theme = "dark"] {
+    --bg-primary: var(--bg-primary-dark);
+    --bg-secondary: var(--bg-secondary-dark);
+    --bg-tertiary: var(--bg-tertiary-dark);
+
+    --text-primary: var(--text-primary-dark);
+    --text-secondary: var(--text-secondary-dark);
+    --text-invert: var(--text-invert-dark);
+
+    --shadow: var(--shadow-dark);
+
+    --sticky-bars: var(--sticky-bars-dark);
+    --card: var(--card-dark);
+    --card-hover: var(--card-hover-dark);
+    --input: var(--input-dark);
+
+    --button-primary-fill: var(--button-primary-fill-dark);
+    --button-primary-fill-hover: var(--button-primary-fill-hover-dark);
+    --button-primary-text: var(--button-primary-text-dark);
+
+    --button-primary-fill-invert: var(--button-primary-fill-light);
+
+    --button-secondary-fill: var(--button-secondary-fill-dark);
+    --button-secondary-fill-hover: var(--button-secondary-fill-hover-dark);
+    --button-secondary-text: var(--button-secondary-text-dark);
+
+    --filter-button-fill: var(--filter-button-fill-dark);
+    --filter-button-outline: var(--filter-button-outline-dark);
+    --filter-button-text: var(--filter-button-text-dark);
+
+    --filter-bar-shadow: var(--filter-bar-shadow-dark);
+
+    --error: var(--error-dark);
+    --error-text: var(--error-text-dark);
+    
+    --navbar-highlight: var(--navbar-highlight-dark);
+    --navbar-highlight-hover: var(--navbar-highlight-hover-dark);
+
+    --home-highlight: var(--home-highlight-dark);
+    --trend-highlight: var(--trend-highlight-dark);
+    --post-highlight: var(--post-highlight-dark);
+    --notif-highlight: var(--notif-highlight-dark);
+    --settings-highlight: var(--settings-highlight-dark);
+
+    --post-icon: var(--post-icon-dark);
+}
